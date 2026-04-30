@@ -1,0 +1,26 @@
+# ZooDex Unicorn Design
+
+## Style Prompt
+
+Sparse developer-event ASCII title-card composition with a compact #d8d1e8 ASCII unicorn above the headline, animal-specific sparkle accents, generous negative space, and precise typographic spacing.
+
+## Colors
+
+- Canvas: #050505
+- Ink: #d8e9ff
+- Animal: #d8d1e8
+- Accent: #c07bd8
+- Secondary: #7aa7d9
+
+## Motion
+
+- Animal motion: prance
+- Accent behavior: sparkle
+- Shape variant: mirror
+
+## What NOT to Do
+
+- Do not use gradients, terminal-rain effects, or noisy glitch animation.
+- Do not let frame changes resize or shift the layout.
+- Do not add image assets for the animal.
+- Do not overcrowd the hero; keep the ASCII scene smaller than the heading.

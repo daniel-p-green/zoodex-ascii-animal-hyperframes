@@ -1,0 +1,406 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - heading "ZooDex" [level=1] [ref=e3]
+    - paragraph [ref=e4]: 40 ASCII animals / profile-specific motion
+  - main [ref=e5]:
+    - article [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: ~o~
+        - generic [ref=e9]: ~o~
+        - generic [ref=e10]: "--------.&"
+        - generic [ref=e12]: "@,@ ( = ) (.---.) ^^^^^^"
+      - heading "frog" [level=2] [ref=e14]
+      - generic [ref=e19]:
+        - generic [ref=e20]: hop
+        - generic [ref=e21]: flies
+      - code [ref=e22]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal frog --heading "Announcing DevDay" --output zoodex-frog
+    - article [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]: .. .
+        - generic [ref=e26]: "*"
+        - generic [ref=e28]: /\_/\ ( o.o ) > ^ <
+      - heading "cat" [level=2] [ref=e30]
+      - generic [ref=e35]:
+        - generic [ref=e36]: tail-flick
+        - generic [ref=e37]: paw
+      - code [ref=e38]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal cat --heading "Announcing DevDay" --output zoodex-cat
+    - article [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]: "=={ }=="
+        - generic [ref=e42]: ..
+        - generic [ref=e44]: / \__/\ ( o.o ) / ^ \ /_|___|_\ U U
+      - heading "dog" [level=2] [ref=e46]
+      - generic [ref=e51]:
+        - generic [ref=e52]: tail-wag
+        - generic [ref=e53]: bone
+      - code [ref=e54]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal dog --heading "Announcing DevDay" --output zoodex-dog
+    - article [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e57]: ~~~
+        - generic [ref=e58]: ~
+        - generic [ref=e60]: ",_ (o)> /) ) ^^"
+      - heading "bird" [level=2] [ref=e62]
+      - generic [ref=e67]:
+        - generic [ref=e68]: wing-flap
+        - generic [ref=e69]: air
+      - code [ref=e70]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bird --heading "Announcing DevDay" --output zoodex-bird
+    - article [ref=e71]:
+      - generic [ref=e72]:
+        - generic [ref=e73]: .. ..
+        - generic [ref=e74]: "'"
+        - generic [ref=e76]: (\_/) (o.o) / > c(_)
+      - heading "rabbit" [level=2] [ref=e78]
+      - generic [ref=e83]:
+        - generic [ref=e84]: hop
+        - generic [ref=e85]: dust
+      - code [ref=e86]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal rabbit --heading "Announcing DevDay" --output zoodex-rabbit
+    - article [ref=e87]:
+      - generic [ref=e88]:
+        - generic [ref=e89]: "*"
+        - generic [ref=e90]: "*"
+        - generic [ref=e92]: ",___, {o,o} |)__) \" \" \""
+      - heading "owl" [level=2] [ref=e94]
+      - generic [ref=e99]:
+        - generic [ref=e100]: blink
+        - generic [ref=e101]: stars
+      - code [ref=e102]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal owl --heading "Announcing DevDay" --output zoodex-owl
+    - article [ref=e103]:
+      - generic [ref=e104]:
+        - generic [ref=e105]: ",,"
+        - generic [ref=e106]: "`"
+        - generic [ref=e108]: /\ /\ ( o.o ) > ^ < / \
+      - heading "fox" [level=2] [ref=e110]
+      - generic [ref=e115]:
+        - generic [ref=e116]: tail-flick
+        - generic [ref=e117]: leaves
+      - code [ref=e118]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal fox --heading "Announcing DevDay" --output zoodex-fox
+    - article [ref=e119]:
+      - generic [ref=e120]:
+        - generic [ref=e121]: . .
+        - generic [ref=e122]: h
+        - generic [ref=e124]: (o)_(o) ( ._. ) /| |\ " "
+      - heading "bear" [level=2] [ref=e126]
+      - generic [ref=e131]:
+        - generic [ref=e132]: blink
+        - generic [ref=e133]: paw
+      - code [ref=e134]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bear --heading "Announcing DevDay" --output zoodex-bear
+    - article [ref=e135]:
+      - generic [ref=e136]:
+        - generic [ref=e137]: ..
+        - generic [ref=e138]: .
+        - generic [ref=e140]: ()__() (='.' ) (")_(")
+      - heading "mouse" [level=2] [ref=e142]
+      - generic [ref=e147]:
+        - generic [ref=e148]: scurry
+        - generic [ref=e149]: crumbs
+      - code [ref=e150]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal mouse --heading "Announcing DevDay" --output zoodex-mouse
+    - article [ref=e151]:
+      - generic [ref=e152]:
+        - generic [ref=e153]: o o
+        - generic [ref=e154]: ~ ~
+        - generic [ref=e156]: "><(((('> <'))))>< ~~~"
+      - heading "fish" [level=2] [ref=e158]
+      - generic [ref=e163]:
+        - generic [ref=e164]: swim
+        - generic [ref=e165]: bubbles
+      - code [ref=e166]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal fish --heading "Announcing DevDay" --output zoodex-fish
+    - article [ref=e167]:
+      - generic [ref=e168]:
+        - generic [ref=e169]: ....
+        - generic [ref=e170]: _
+        - generic [ref=e172]: ____ /o \ /__ _\ '--'
+      - heading "turtle" [level=2] [ref=e174]
+      - generic [ref=e179]:
+        - generic [ref=e180]: crawl
+        - generic [ref=e181]: trail
+      - code [ref=e182]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal turtle --heading "Announcing DevDay" --output zoodex-turtle
+    - article [ref=e183]:
+      - generic [ref=e184]:
+        - generic [ref=e185]: . .
+        - generic [ref=e186]: "'"
+        - generic [ref=e188]: _ _ (.)---(.) ( . ) ^^ ^^
+      - heading "crab" [level=2] [ref=e190]
+      - generic [ref=e195]:
+        - generic [ref=e196]: scuttle
+        - generic [ref=e197]: sand
+      - code [ref=e198]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal crab --heading "Announcing DevDay" --output zoodex-crab
+    - article [ref=e199]:
+      - generic [ref=e200]:
+        - generic [ref=e201]: . .
+        - generic [ref=e202]: "*"
+        - generic [ref=e204]: _ _ \(o)/ / \ / \
+      - heading "butterfly" [level=2] [ref=e206]
+      - generic [ref=e211]:
+        - generic [ref=e212]: flutter
+        - generic [ref=e213]: pollen
+      - code [ref=e214]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal butterfly --heading "Announcing DevDay" --output zoodex-butterfly
+    - article [ref=e215]:
+      - generic [ref=e216]:
+        - generic [ref=e217]: ...
+        - generic [ref=e218]: +
+        - generic [ref=e220]: \ / >(o)< /===\ \_/
+      - heading "bee" [level=2] [ref=e222]
+      - generic [ref=e227]:
+        - generic [ref=e228]: flutter
+        - generic [ref=e229]: pollen
+      - code [ref=e230]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bee --heading "Announcing DevDay" --output zoodex-bee
+    - article [ref=e231]:
+      - generic [ref=e232]:
+        - generic [ref=e233]: "--"
+        - generic [ref=e234]: ..
+        - generic [ref=e236]: __ /o \__ \__ / \/
+      - heading "snake" [level=2] [ref=e238]
+      - generic [ref=e243]:
+        - generic [ref=e244]: slither
+        - generic [ref=e245]: tongue
+      - code [ref=e246]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal snake --heading "Announcing DevDay" --output zoodex-snake
+    - article [ref=e247]:
+      - generic [ref=e248]:
+        - generic [ref=e249]: "* *"
+        - generic [ref=e250]: _ _
+        - generic [ref=e252]: _~_ (o o) / V \ /( )\ ^^ ^^
+      - heading "penguin" [level=2] [ref=e254]
+      - generic [ref=e259]:
+        - generic [ref=e260]: waddle
+        - generic [ref=e261]: snow
+      - code [ref=e262]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal penguin --heading "Announcing DevDay" --output zoodex-penguin
+    - article [ref=e263]:
+      - generic [ref=e264]:
+        - generic [ref=e265]: ~ ~
+        - generic [ref=e266]: ">"
+        - generic [ref=e268]: __ <(o ) ( )> ^^
+      - heading "duck" [level=2] [ref=e270]
+      - generic [ref=e275]:
+        - generic [ref=e276]: wing-flap
+        - generic [ref=e277]: ripples
+      - code [ref=e278]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal duck --heading "Announcing DevDay" --output zoodex-duck
+    - article [ref=e279]:
+      - generic [ref=e280]:
+        - generic [ref=e281]: "*"
+        - generic [ref=e282]: "`"
+        - generic [ref=e284]: /\ /\ / \ /\_/\ / \ ( o o ) \ ^ /
+      - heading "bat" [level=2] [ref=e286]
+      - generic [ref=e291]:
+        - generic [ref=e292]: wing-flap
+        - generic [ref=e293]: night
+      - code [ref=e294]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bat --heading "Announcing DevDay" --output zoodex-bat
+    - article [ref=e295]:
+      - generic [ref=e296]:
+        - generic [ref=e297]: .....
+        - generic [ref=e298]: _
+        - generic [ref=e300]: __@ / \__ \__ _) '--'
+      - heading "snail" [level=2] [ref=e302]
+      - generic [ref=e307]:
+        - generic [ref=e308]: crawl
+        - generic [ref=e309]: trail
+      - code [ref=e310]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal snail --heading "Announcing DevDay" --output zoodex-snail
+    - article [ref=e311]:
+      - generic [ref=e312]:
+        - generic [ref=e313]: ..
+        - generic [ref=e314]: "!"
+        - generic [ref=e316]: __ /o \__ / ) \_/\_/ ^^
+      - heading "dinosaur" [level=2] [ref=e318]
+      - generic [ref=e323]:
+        - generic [ref=e324]: stomp
+        - generic [ref=e325]: dust
+      - code [ref=e326]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal dinosaur --heading "Announcing DevDay" --output zoodex-dinosaur
+    - article [ref=e327]:
+      - generic [ref=e328]:
+        - generic [ref=e329]: .. ..
+        - generic [ref=e330]: "'"
+        - generic [ref=e332]: /\_ (o ) /|\_ / _) /_/ U
+      - heading "kangaroo" [level=2] [ref=e334]
+      - generic [ref=e339]:
+        - generic [ref=e340]: hop
+        - generic [ref=e341]: dust
+      - code [ref=e342]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal kangaroo --heading "Announcing DevDay" --output zoodex-kangaroo
+    - article [ref=e343]:
+      - generic [ref=e344]:
+        - generic [ref=e345]: o
+        - generic [ref=e346]: ~ ~
+        - generic [ref=e348]: ____ < o _\ \___) ~~~
+      - heading "whale" [level=2] [ref=e350]
+      - generic [ref=e355]:
+        - generic [ref=e356]: swim
+        - generic [ref=e357]: spout
+      - code [ref=e358]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal whale --heading "Announcing DevDay" --output zoodex-whale
+    - article [ref=e359]:
+      - generic [ref=e360]:
+        - generic [ref=e361]: o o
+        - generic [ref=e362]: ~
+        - generic [ref=e364]: .---. ( o o ) \ ^ / /| |\
+      - heading "octopus" [level=2] [ref=e366]
+      - generic [ref=e371]:
+        - generic [ref=e372]: float
+        - generic [ref=e373]: bubbles
+      - code [ref=e374]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal octopus --heading "Announcing DevDay" --output zoodex-octopus
+    - article [ref=e375]:
+      - generic [ref=e376]:
+        - generic [ref=e377]: o
+        - generic [ref=e378]: .
+        - generic [ref=e380]: .---. ( o o ) \___/ | |
+      - heading "jellyfish" [level=2] [ref=e382]
+      - generic [ref=e387]:
+        - generic [ref=e388]: float
+        - generic [ref=e389]: bubbles
+      - code [ref=e390]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal jellyfish --heading "Announcing DevDay" --output zoodex-jellyfish
+    - article [ref=e391]:
+      - generic [ref=e392]:
+        - generic [ref=e393]: "--"
+        - generic [ref=e394]: ",,"
+        - generic [ref=e396]: __ (o )__ / / \_/\_/
+      - heading "lizard" [level=2] [ref=e398]
+      - generic [ref=e403]:
+        - generic [ref=e404]: slither
+        - generic [ref=e405]: tongue
+      - code [ref=e406]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal lizard --heading "Announcing DevDay" --output zoodex-lizard
+    - article [ref=e407]:
+      - generic [ref=e408]:
+        - generic [ref=e409]: "* *"
+        - generic [ref=e410]: +
+        - generic [ref=e412]: /\ , (o )/ /|\_ / \
+      - heading "unicorn" [level=2] [ref=e414]
+      - generic [ref=e419]:
+        - generic [ref=e420]: prance
+        - generic [ref=e421]: sparkle
+      - code [ref=e422]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal unicorn --heading "Announcing DevDay" --output zoodex-unicorn
+    - article [ref=e423]:
+      - generic [ref=e424]:
+        - generic [ref=e425]: "101"
+        - generic [ref=e426]: .
+        - generic [ref=e428]: "[o_o] /|___|\\ / \\"
+      - heading "robot pet" [level=2] [ref=e430]
+      - generic [ref=e435]:
+        - generic [ref=e436]: blink
+        - generic [ref=e437]: signal
+      - code [ref=e438]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal robot-pet --heading "Announcing DevDay" --output zoodex-robot-pet
+    - article [ref=e439]:
+      - generic [ref=e440]:
+        - generic [ref=e441]: o o
+        - generic [ref=e442]: ~
+        - generic [ref=e444]: =<o_o>= /| |\ / \
+      - heading "axolotl" [level=2] [ref=e446]
+      - generic [ref=e451]:
+        - generic [ref=e452]: swim
+        - generic [ref=e453]: bubbles
+      - code [ref=e454]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal axolotl --heading "Announcing DevDay" --output zoodex-axolotl
+    - article [ref=e455]:
+      - generic [ref=e456]:
+        - generic [ref=e457]: ..
+        - generic [ref=e458]: "*"
+        - generic [ref=e460]: /\_/\ ( o-o ) /| |\ / \
+      - heading "masked critter" [level=2] [ref=e462]
+      - generic [ref=e467]:
+        - generic [ref=e468]: scurry
+        - generic [ref=e469]: spark
+      - code [ref=e470]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal masked-critter --heading "Announcing DevDay" --output zoodex-masked-critter
+    - article [ref=e471]:
+      - generic [ref=e472]:
+        - generic [ref=e473]: ..
+        - generic [ref=e474]: "'"
+        - generic [ref=e476]: ",_) / oo\\ / /|_) / \\"
+      - heading "horse" [level=2] [ref=e478]
+      - generic [ref=e483]:
+        - generic [ref=e484]: prance
+        - generic [ref=e485]: dust
+      - code [ref=e486]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal horse --heading "Announcing DevDay" --output zoodex-horse
+    - article [ref=e487]:
+      - generic [ref=e488]:
+        - generic [ref=e489]: ~ ~
+        - generic [ref=e490]: o
+        - generic [ref=e492]: __ (o )_ /____/ ~~~
+      - heading "seal" [level=2] [ref=e494]
+      - generic [ref=e499]:
+        - generic [ref=e500]: slide
+        - generic [ref=e501]: splash
+      - code [ref=e502]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal seal --heading "Announcing DevDay" --output zoodex-seal
+    - article [ref=e503]:
+      - generic [ref=e504]:
+        - generic [ref=e505]: o
+        - generic [ref=e506]: .
+        - generic [ref=e508]: /\ (oo) /||\ ||
+      - heading "squid" [level=2] [ref=e510]
+      - generic [ref=e515]:
+        - generic [ref=e516]: float
+        - generic [ref=e517]: bubbles
+      - code [ref=e518]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal squid --heading "Announcing DevDay" --output zoodex-squid
+    - article [ref=e519]:
+      - generic [ref=e520]:
+        - generic [ref=e521]: ^^^^
+        - generic [ref=e522]: "'"
+        - generic [ref=e524]: /\ /\ ( o.o ) /Y\ / \
+      - heading "goat" [level=2] [ref=e526]
+      - generic [ref=e531]:
+        - generic [ref=e532]: head-bob
+        - generic [ref=e533]: grass
+      - code [ref=e534]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal goat --heading "Announcing DevDay" --output zoodex-goat
+    - article [ref=e535]:
+      - generic [ref=e536]:
+        - generic [ref=e537]: ^^^^
+        - generic [ref=e538]: ..
+        - generic [ref=e540]: (__) (oo) /| |\ /--\
+      - heading "cow" [level=2] [ref=e542]
+      - generic [ref=e547]:
+        - generic [ref=e548]: chew
+        - generic [ref=e549]: grass
+      - code [ref=e550]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal cow --heading "Announcing DevDay" --output zoodex-cow
+    - article [ref=e551]:
+      - generic [ref=e552]:
+        - generic [ref=e553]: .. ..
+        - generic [ref=e554]: ~
+        - generic [ref=e556]: _._ (o o) (oo) /| |\
+      - heading "pig" [level=2] [ref=e558]
+      - generic [ref=e563]:
+        - generic [ref=e564]: wiggle
+        - generic [ref=e565]: mud
+      - code [ref=e566]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal pig --heading "Announcing DevDay" --output zoodex-pig
+    - article [ref=e567]:
+      - generic [ref=e568]:
+        - generic [ref=e569]: oo
+        - generic [ref=e570]: .
+        - generic [ref=e572]: (ooo) (o.o ) (____) ^^ ^^
+      - heading "sheep" [level=2] [ref=e574]
+      - generic [ref=e579]:
+        - generic [ref=e580]: bounce
+        - generic [ref=e581]: puff
+      - code [ref=e582]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal sheep --heading "Announcing DevDay" --output zoodex-sheep
+    - article [ref=e583]:
+      - generic [ref=e584]:
+        - generic [ref=e585]: ..
+        - generic [ref=e586]: .
+        - generic [ref=e588]: __ <(o ) /|\ ^^
+      - heading "chicken" [level=2] [ref=e590]
+      - generic [ref=e595]:
+        - generic [ref=e596]: peck
+        - generic [ref=e597]: grain
+      - code [ref=e598]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal chicken --heading "Announcing DevDay" --output zoodex-chicken
+    - article [ref=e599]:
+      - generic [ref=e600]:
+        - generic [ref=e601]: ~~~
+        - generic [ref=e602]: "!"
+        - generic [ref=e604]: __ <(o )> /|\ / \
+      - heading "parrot" [level=2] [ref=e606]
+      - generic [ref=e611]:
+        - generic [ref=e612]: wing-flap
+        - generic [ref=e613]: air
+      - code [ref=e614]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal parrot --heading "Announcing DevDay" --output zoodex-parrot
+    - article [ref=e615]:
+      - generic [ref=e616]:
+        - generic [ref=e617]: ",,"
+        - generic [ref=e618]: "`"
+        - generic [ref=e620]: ( )_( ) ( o o ) \ - / / \
+      - heading "koala" [level=2] [ref=e622]
+      - generic [ref=e627]:
+        - generic [ref=e628]: blink
+        - generic [ref=e629]: leaf
+      - code [ref=e630]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal koala --heading "Announcing DevDay" --output zoodex-koala
+    - article [ref=e631]:
+      - generic [ref=e632]:
+        - generic [ref=e633]: ",,"
+        - generic [ref=e634]: _
+        - generic [ref=e636]: (o.o) /| |\ | | / \
+      - heading "sloth" [level=2] [ref=e638]
+      - generic [ref=e643]:
+        - generic [ref=e644]: slow-wave
+        - generic [ref=e645]: leaf
+      - code [ref=e646]: node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal sloth --heading "Announcing DevDay" --output zoodex-sloth

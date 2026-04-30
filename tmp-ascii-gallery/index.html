@@ -1,0 +1,2696 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ZooDex ASCII Animal Gallery</title>
+    <style>
+      :root {
+        --canvas: #050505;
+        --ink: #f7f7f2;
+        --muted: #98a6b5;
+        --panel: #0b1f33;
+        --line: #17344f;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 44px;
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      header {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 32px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(42px, 6vw, 88px);
+        font-weight: 560;
+        line-height: 0.95;
+        letter-spacing: 0;
+      }
+
+      .count {
+        margin: 0;
+        color: var(--muted);
+        font: 500 14px/1.4 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        text-transform: uppercase;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 18px;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 20px;
+        background: var(--panel);
+      }
+
+      .scene {
+        display: grid;
+        min-height: 216px;
+        place-items: center;
+        overflow: hidden;
+        border-radius: 6px;
+        background: #02070d;
+      }
+
+      .frame {
+        margin: 0;
+        color: var(--ink);
+        font: 650 23px/1.08 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        letter-spacing: 0;
+        white-space: pre;
+      }
+
+      .name-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-top: 14px;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 560;
+        text-transform: capitalize;
+      }
+
+      .swatches {
+        display: flex;
+        gap: 6px;
+      }
+
+      .swatch {
+        width: 14px;
+        height: 14px;
+        border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+        border-radius: 50%;
+        background: var(--color);
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 12px 0;
+      }
+
+      .tag {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 4px 8px;
+        color: var(--muted);
+        font: 500 11px/1 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        text-transform: uppercase;
+      }
+
+      code {
+        display: block;
+        overflow-wrap: anywhere;
+        color: var(--muted);
+        font: 500 12px/1.45 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>ZooDex</h1>
+      <p class="count">40 ASCII animals / 91 shape variants / profile-specific motion</p>
+    </header>
+    <main class="grid">
+      <article
+      class="card"
+      data-animal="frog"
+      data-motion="hop"
+      data-accent="flies"
+      style="--animal:#31b83f;--accent:#2383ff;--secondary:#ff7a1a"
+    >
+      <div class="scene">
+        <pre class="frame">   @..@
+  (----)
+ (  ==  )
+/(  --  )\
+  ^^  ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>frog</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#31b83f"></span>
+          <span class="swatch" style="--color:#2383ff"></span>
+          <span class="swatch" style="--color:#ff7a1a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">hop</span>
+        <span class="tag">flies</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal frog --variant default --heading "ZooDex" --output zoodex-frog-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="frog"
+      data-motion="hop"
+      data-accent="flies"
+      style="--animal:#31b83f;--accent:#2383ff;--secondary:#ff7a1a"
+    >
+      <div class="scene">
+        <pre class="frame">   @..@
+  (----)
+ (  ==  )
+/(  --  )\
+  ^^  ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>frog</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#31b83f"></span>
+          <span class="swatch" style="--color:#2383ff"></span>
+          <span class="swatch" style="--color:#ff7a1a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">hop</span>
+        <span class="tag">flies</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal frog --variant mirror --heading "ZooDex" --output zoodex-frog-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="cat"
+      data-motion="tail-flick"
+      data-accent="paw"
+      style="--animal:#4b4a45;--accent:#d99b35;--secondary:#8a8177"
+    >
+      <div class="scene">
+        <pre class="frame"> /\_/\
+( o.o )~~
+ &gt; ^ &lt;
+ /   \</pre>
+      </div>
+      <div class="name-row">
+        <h2>cat</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4b4a45"></span>
+          <span class="swatch" style="--color:#d99b35"></span>
+          <span class="swatch" style="--color:#8a8177"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">tail-flick</span>
+        <span class="tag">paw</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal cat --variant default --heading "ZooDex" --output zoodex-cat-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="cat"
+      data-motion="tail-flick"
+      data-accent="paw"
+      style="--animal:#4b4a45;--accent:#d99b35;--secondary:#8a8177"
+    >
+      <div class="scene">
+        <pre class="frame">    /\_/\
+ ~~( o.o )
+    &gt; ^ &lt;
+    /   \</pre>
+      </div>
+      <div class="name-row">
+        <h2>cat</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4b4a45"></span>
+          <span class="swatch" style="--color:#d99b35"></span>
+          <span class="swatch" style="--color:#8a8177"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">tail-flick</span>
+        <span class="tag">paw</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal cat --variant mirror --heading "ZooDex" --output zoodex-cat-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="dog"
+      data-motion="tail-wag"
+      data-accent="bone"
+      style="--animal:#8b5a2b;--accent:#c7442e;--secondary:#e6b36a"
+    >
+      <div class="scene">
+        <pre class="frame"> / \__/\
+(  o.o )~
+ /  ^  \
+/_|___|_\
+  U   U</pre>
+      </div>
+      <div class="name-row">
+        <h2>dog</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8b5a2b"></span>
+          <span class="swatch" style="--color:#c7442e"></span>
+          <span class="swatch" style="--color:#e6b36a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">tail-wag</span>
+        <span class="tag">bone</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal dog --variant default --heading "ZooDex" --output zoodex-dog-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="dog"
+      data-motion="tail-wag"
+      data-accent="bone"
+      style="--animal:#8b5a2b;--accent:#c7442e;--secondary:#e6b36a"
+    >
+      <div class="scene">
+        <pre class="frame">  /\__/ \
+ ~( o.o  )
+  /  ^  \
+ /_|___|_\
+   U   U</pre>
+      </div>
+      <div class="name-row">
+        <h2>dog</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8b5a2b"></span>
+          <span class="swatch" style="--color:#c7442e"></span>
+          <span class="swatch" style="--color:#e6b36a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">tail-wag</span>
+        <span class="tag">bone</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal dog --variant mirror --heading "ZooDex" --output zoodex-dog-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="dog"
+      data-motion="tail-wag"
+      data-accent="bone"
+      style="--animal:#8b5a2b;--accent:#c7442e;--secondary:#e6b36a"
+    >
+      <div class="scene">
+        <pre class="frame"> /\_/\
+( o.o )
+/  ^  \
+ U---U</pre>
+      </div>
+      <div class="name-row">
+        <h2>dog</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8b5a2b"></span>
+          <span class="swatch" style="--color:#c7442e"></span>
+          <span class="swatch" style="--color:#e6b36a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">puppy</span>
+        <span class="tag">tail-wag</span>
+        <span class="tag">bone</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal dog --variant puppy --heading "ZooDex" --output zoodex-dog-puppy</code>
+    </article>
+<article
+      class="card"
+      data-animal="bird"
+      data-motion="wing-flap"
+      data-accent="air"
+      style="--animal:#2f7abf;--accent:#66aee8;--secondary:#f2a23a"
+    >
+      <div class="scene">
+        <pre class="frame">  ,_
+ &lt;(o )&gt;
+  /|\
+  ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>bird</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#2f7abf"></span>
+          <span class="swatch" style="--color:#66aee8"></span>
+          <span class="swatch" style="--color:#f2a23a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">air</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bird --variant default --heading "ZooDex" --output zoodex-bird-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="bird"
+      data-motion="wing-flap"
+      data-accent="air"
+      style="--animal:#2f7abf;--accent:#66aee8;--secondary:#f2a23a"
+    >
+      <div class="scene">
+        <pre class="frame">      _,
+   &lt;( o)&gt;
+     /|\
+      ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>bird</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#2f7abf"></span>
+          <span class="swatch" style="--color:#66aee8"></span>
+          <span class="swatch" style="--color:#f2a23a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">air</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bird --variant mirror --heading "ZooDex" --output zoodex-bird-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="bird"
+      data-motion="wing-flap"
+      data-accent="air"
+      style="--animal:#2f7abf;--accent:#66aee8;--secondary:#f2a23a"
+    >
+      <div class="scene">
+        <pre class="frame">  __
+ &lt;(o )
+ /)__)
+  ||</pre>
+      </div>
+      <div class="name-row">
+        <h2>bird</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#2f7abf"></span>
+          <span class="swatch" style="--color:#66aee8"></span>
+          <span class="swatch" style="--color:#f2a23a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">perched</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">air</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bird --variant perched --heading "ZooDex" --output zoodex-bird-perched</code>
+    </article>
+<article
+      class="card"
+      data-animal="rabbit"
+      data-motion="hop"
+      data-accent="dust"
+      style="--animal:#b7aaa0;--accent:#d7b08d;--secondary:#7f746c"
+    >
+      <div class="scene">
+        <pre class="frame"> (\_/)
+ (o.o)
+ /| |\
+c(_ _)</pre>
+      </div>
+      <div class="name-row">
+        <h2>rabbit</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#b7aaa0"></span>
+          <span class="swatch" style="--color:#d7b08d"></span>
+          <span class="swatch" style="--color:#7f746c"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">hop</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal rabbit --variant default --heading "ZooDex" --output zoodex-rabbit-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="rabbit"
+      data-motion="hop"
+      data-accent="dust"
+      style="--animal:#b7aaa0;--accent:#d7b08d;--secondary:#7f746c"
+    >
+      <div class="scene">
+        <pre class="frame">   (\_/)
+   (o.o)
+   /| |\
+   (_ _)c</pre>
+      </div>
+      <div class="name-row">
+        <h2>rabbit</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#b7aaa0"></span>
+          <span class="swatch" style="--color:#d7b08d"></span>
+          <span class="swatch" style="--color:#7f746c"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">hop</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal rabbit --variant mirror --heading "ZooDex" --output zoodex-rabbit-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="rabbit"
+      data-motion="hop"
+      data-accent="dust"
+      style="--animal:#b7aaa0;--accent:#d7b08d;--secondary:#7f746c"
+    >
+      <div class="scene">
+        <pre class="frame"> (\_/)
+ (o.o)
+c(&quot;)(&quot;)</pre>
+      </div>
+      <div class="name-row">
+        <h2>rabbit</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#b7aaa0"></span>
+          <span class="swatch" style="--color:#d7b08d"></span>
+          <span class="swatch" style="--color:#7f746c"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">sitting</span>
+        <span class="tag">hop</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal rabbit --variant sitting --heading "ZooDex" --output zoodex-rabbit-sitting</code>
+    </article>
+<article
+      class="card"
+      data-animal="owl"
+      data-motion="blink"
+      data-accent="stars"
+      style="--animal:#7b5b3e;--accent:#e2b84d;--secondary:#d7d2c8"
+    >
+      <div class="scene">
+        <pre class="frame">  ,___,
+ {o,o}
+ /)__)\
+  &quot; &quot;</pre>
+      </div>
+      <div class="name-row">
+        <h2>owl</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#7b5b3e"></span>
+          <span class="swatch" style="--color:#e2b84d"></span>
+          <span class="swatch" style="--color:#d7d2c8"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">blink</span>
+        <span class="tag">stars</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal owl --variant default --heading "ZooDex" --output zoodex-owl-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="owl"
+      data-motion="blink"
+      data-accent="stars"
+      style="--animal:#7b5b3e;--accent:#e2b84d;--secondary:#d7d2c8"
+    >
+      <div class="scene">
+        <pre class="frame">  ,___,
+   {o,o}
+  /(__(\
+    &quot; &quot;</pre>
+      </div>
+      <div class="name-row">
+        <h2>owl</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#7b5b3e"></span>
+          <span class="swatch" style="--color:#e2b84d"></span>
+          <span class="swatch" style="--color:#d7d2c8"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">blink</span>
+        <span class="tag">stars</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal owl --variant mirror --heading "ZooDex" --output zoodex-owl-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="fox"
+      data-motion="tail-flick"
+      data-accent="leaves"
+      style="--animal:#c96d2d;--accent:#f0b35a;--secondary:#5d3a22"
+    >
+      <div class="scene">
+        <pre class="frame"> /\   /\
+(  o.o  )
+ &gt;  ^  &lt;
+ /\___/\~~</pre>
+      </div>
+      <div class="name-row">
+        <h2>fox</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#c96d2d"></span>
+          <span class="swatch" style="--color:#f0b35a"></span>
+          <span class="swatch" style="--color:#5d3a22"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">tail-flick</span>
+        <span class="tag">leaves</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal fox --variant default --heading "ZooDex" --output zoodex-fox-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="fox"
+      data-motion="tail-flick"
+      data-accent="leaves"
+      style="--animal:#c96d2d;--accent:#f0b35a;--secondary:#5d3a22"
+    >
+      <div class="scene">
+        <pre class="frame">   /\   /\
+  (  o.o  )
+   &gt;  ^  &lt;
+ ~~/\___/\</pre>
+      </div>
+      <div class="name-row">
+        <h2>fox</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#c96d2d"></span>
+          <span class="swatch" style="--color:#f0b35a"></span>
+          <span class="swatch" style="--color:#5d3a22"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">tail-flick</span>
+        <span class="tag">leaves</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal fox --variant mirror --heading "ZooDex" --output zoodex-fox-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="bear"
+      data-motion="blink"
+      data-accent="paw"
+      style="--animal:#6b4a32;--accent:#d8a65f;--secondary:#3e3026"
+    >
+      <div class="scene">
+        <pre class="frame"> (o)_(o)
+(  ._.  )
+ /|   |\
+  &quot;   &quot;</pre>
+      </div>
+      <div class="name-row">
+        <h2>bear</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#6b4a32"></span>
+          <span class="swatch" style="--color:#d8a65f"></span>
+          <span class="swatch" style="--color:#3e3026"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">blink</span>
+        <span class="tag">paw</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bear --variant default --heading "ZooDex" --output zoodex-bear-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="bear"
+      data-motion="blink"
+      data-accent="paw"
+      style="--animal:#6b4a32;--accent:#d8a65f;--secondary:#3e3026"
+    >
+      <div class="scene">
+        <pre class="frame"> (o)_(o)
+(  ._.  )
+ /|   |\
+  &quot;   &quot;</pre>
+      </div>
+      <div class="name-row">
+        <h2>bear</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#6b4a32"></span>
+          <span class="swatch" style="--color:#d8a65f"></span>
+          <span class="swatch" style="--color:#3e3026"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">blink</span>
+        <span class="tag">paw</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bear --variant mirror --heading "ZooDex" --output zoodex-bear-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="mouse"
+      data-motion="scurry"
+      data-accent="crumbs"
+      style="--animal:#8d8f92;--accent:#e0b17a;--secondary:#5b5d60"
+    >
+      <div class="scene">
+        <pre class="frame"> ()__()
+(=&#39;.&#39; )
+ (&quot;)_(&quot;)</pre>
+      </div>
+      <div class="name-row">
+        <h2>mouse</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8d8f92"></span>
+          <span class="swatch" style="--color:#e0b17a"></span>
+          <span class="swatch" style="--color:#5b5d60"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">scurry</span>
+        <span class="tag">crumbs</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal mouse --variant default --heading "ZooDex" --output zoodex-mouse-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="mouse"
+      data-motion="scurry"
+      data-accent="crumbs"
+      style="--animal:#8d8f92;--accent:#e0b17a;--secondary:#5b5d60"
+    >
+      <div class="scene">
+        <pre class="frame">  ()__()
+  ( &#39;.&#39;=)
+ (&quot;)_(&quot;)</pre>
+      </div>
+      <div class="name-row">
+        <h2>mouse</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8d8f92"></span>
+          <span class="swatch" style="--color:#e0b17a"></span>
+          <span class="swatch" style="--color:#5b5d60"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">scurry</span>
+        <span class="tag">crumbs</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal mouse --variant mirror --heading "ZooDex" --output zoodex-mouse-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="fish"
+      data-motion="swim"
+      data-accent="bubbles"
+      style="--animal:#1f9ca0;--accent:#88d8e8;--secondary:#0f6d72"
+    >
+      <div class="scene">
+        <pre class="frame">  &gt;&lt;((((&#39;&gt;
+ &lt;&#39;))))&gt;&lt;
+    ~~~</pre>
+      </div>
+      <div class="name-row">
+        <h2>fish</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#1f9ca0"></span>
+          <span class="swatch" style="--color:#88d8e8"></span>
+          <span class="swatch" style="--color:#0f6d72"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">swim</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal fish --variant default --heading "ZooDex" --output zoodex-fish-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="fish"
+      data-motion="swim"
+      data-accent="bubbles"
+      style="--animal:#1f9ca0;--accent:#88d8e8;--secondary:#0f6d72"
+    >
+      <div class="scene">
+        <pre class="frame">  &lt;&#39;))))&gt;&lt;
+   &gt;&lt;((((&#39;&gt;
+     ~~~</pre>
+      </div>
+      <div class="name-row">
+        <h2>fish</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#1f9ca0"></span>
+          <span class="swatch" style="--color:#88d8e8"></span>
+          <span class="swatch" style="--color:#0f6d72"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">swim</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal fish --variant mirror --heading "ZooDex" --output zoodex-fish-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="turtle"
+      data-motion="crawl"
+      data-accent="trail"
+      style="--animal:#4e8a48;--accent:#b8a66d;--secondary:#2e5f36"
+    >
+      <div class="scene">
+        <pre class="frame">   ____
+ _/o  o\_
+/__    _\
+  &#39;--&#39;--</pre>
+      </div>
+      <div class="name-row">
+        <h2>turtle</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4e8a48"></span>
+          <span class="swatch" style="--color:#b8a66d"></span>
+          <span class="swatch" style="--color:#2e5f36"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">crawl</span>
+        <span class="tag">trail</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal turtle --variant default --heading "ZooDex" --output zoodex-turtle-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="turtle"
+      data-motion="crawl"
+      data-accent="trail"
+      style="--animal:#4e8a48;--accent:#b8a66d;--secondary:#2e5f36"
+    >
+      <div class="scene">
+        <pre class="frame">    ____
+  _/o  o\_
+  /_    __\
+   --&#39;--&#39;</pre>
+      </div>
+      <div class="name-row">
+        <h2>turtle</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4e8a48"></span>
+          <span class="swatch" style="--color:#b8a66d"></span>
+          <span class="swatch" style="--color:#2e5f36"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">crawl</span>
+        <span class="tag">trail</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal turtle --variant mirror --heading "ZooDex" --output zoodex-turtle-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="turtle"
+      data-motion="crawl"
+      data-accent="trail"
+      style="--animal:#4e8a48;--accent:#b8a66d;--secondary:#2e5f36"
+    >
+      <div class="scene">
+        <pre class="frame">   ___
+ _/o _\_
+/_//__\
+  &#39;--&#39;--</pre>
+      </div>
+      <div class="name-row">
+        <h2>turtle</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4e8a48"></span>
+          <span class="swatch" style="--color:#b8a66d"></span>
+          <span class="swatch" style="--color:#2e5f36"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">shell</span>
+        <span class="tag">crawl</span>
+        <span class="tag">trail</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal turtle --variant shell --heading "ZooDex" --output zoodex-turtle-shell</code>
+    </article>
+<article
+      class="card"
+      data-animal="crab"
+      data-motion="scuttle"
+      data-accent="sand"
+      style="--animal:#d95e4f;--accent:#d8bc82;--secondary:#8f3f35"
+    >
+      <div class="scene">
+        <pre class="frame">  _     _
+ (.)---(.)
+  (  .  )
+ ^^     ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>crab</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d95e4f"></span>
+          <span class="swatch" style="--color:#d8bc82"></span>
+          <span class="swatch" style="--color:#8f3f35"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">scuttle</span>
+        <span class="tag">sand</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal crab --variant default --heading "ZooDex" --output zoodex-crab-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="crab"
+      data-motion="scuttle"
+      data-accent="sand"
+      style="--animal:#d95e4f;--accent:#d8bc82;--secondary:#8f3f35"
+    >
+      <div class="scene">
+        <pre class="frame">  _     _
+ (.)---(.)
+  (  .  )
+ ^^     ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>crab</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d95e4f"></span>
+          <span class="swatch" style="--color:#d8bc82"></span>
+          <span class="swatch" style="--color:#8f3f35"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">scuttle</span>
+        <span class="tag">sand</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal crab --variant mirror --heading "ZooDex" --output zoodex-crab-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="butterfly"
+      data-motion="flutter"
+      data-accent="pollen"
+      style="--animal:#7d65c8;--accent:#ef8ab8;--secondary:#5aa1d8"
+    >
+      <div class="scene">
+        <pre class="frame"> _   _
+\\(o)//
+ /| |\
+/_/ \_\</pre>
+      </div>
+      <div class="name-row">
+        <h2>butterfly</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#7d65c8"></span>
+          <span class="swatch" style="--color:#ef8ab8"></span>
+          <span class="swatch" style="--color:#5aa1d8"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">flutter</span>
+        <span class="tag">pollen</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal butterfly --variant default --heading "ZooDex" --output zoodex-butterfly-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="butterfly"
+      data-motion="flutter"
+      data-accent="pollen"
+      style="--animal:#7d65c8;--accent:#ef8ab8;--secondary:#5aa1d8"
+    >
+      <div class="scene">
+        <pre class="frame"> _   _
+\\(o)//
+ /| |\
+/_/ \_\</pre>
+      </div>
+      <div class="name-row">
+        <h2>butterfly</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#7d65c8"></span>
+          <span class="swatch" style="--color:#ef8ab8"></span>
+          <span class="swatch" style="--color:#5aa1d8"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">flutter</span>
+        <span class="tag">pollen</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal butterfly --variant mirror --heading "ZooDex" --output zoodex-butterfly-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="bee"
+      data-motion="flutter"
+      data-accent="pollen"
+      style="--animal:#d6a21f;--accent:#2f2f2f;--secondary:#f2cf61"
+    >
+      <div class="scene">
+        <pre class="frame">  \   /
+ &gt;(o o)&lt;
+ /==|==\
+   \_/</pre>
+      </div>
+      <div class="name-row">
+        <h2>bee</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d6a21f"></span>
+          <span class="swatch" style="--color:#2f2f2f"></span>
+          <span class="swatch" style="--color:#f2cf61"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">flutter</span>
+        <span class="tag">pollen</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bee --variant default --heading "ZooDex" --output zoodex-bee-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="bee"
+      data-motion="flutter"
+      data-accent="pollen"
+      style="--animal:#d6a21f;--accent:#2f2f2f;--secondary:#f2cf61"
+    >
+      <div class="scene">
+        <pre class="frame">  \   /
+ &gt;(o o)&lt;
+ /==|==\
+   \_/</pre>
+      </div>
+      <div class="name-row">
+        <h2>bee</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d6a21f"></span>
+          <span class="swatch" style="--color:#2f2f2f"></span>
+          <span class="swatch" style="--color:#f2cf61"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">flutter</span>
+        <span class="tag">pollen</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bee --variant mirror --heading "ZooDex" --output zoodex-bee-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="snake"
+      data-motion="slither"
+      data-accent="tongue"
+      style="--animal:#4f8b45;--accent:#d24632;--secondary:#2f5f35"
+    >
+      <div class="scene">
+        <pre class="frame">   __
+ _/o \___
+&lt;__    _/
+   \__/</pre>
+      </div>
+      <div class="name-row">
+        <h2>snake</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4f8b45"></span>
+          <span class="swatch" style="--color:#d24632"></span>
+          <span class="swatch" style="--color:#2f5f35"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">slither</span>
+        <span class="tag">tongue</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal snake --variant default --heading "ZooDex" --output zoodex-snake-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="snake"
+      data-motion="slither"
+      data-accent="tongue"
+      style="--animal:#4f8b45;--accent:#d24632;--secondary:#2f5f35"
+    >
+      <div class="scene">
+        <pre class="frame">      __
+  ___/ o\_
+  \_    __&gt;
+    \__/</pre>
+      </div>
+      <div class="name-row">
+        <h2>snake</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4f8b45"></span>
+          <span class="swatch" style="--color:#d24632"></span>
+          <span class="swatch" style="--color:#2f5f35"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">slither</span>
+        <span class="tag">tongue</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal snake --variant mirror --heading "ZooDex" --output zoodex-snake-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="penguin"
+      data-motion="waddle"
+      data-accent="snow"
+      style="--animal:#34383d;--accent:#7ec8e3;--secondary:#f2b94b"
+    >
+      <div class="scene">
+        <pre class="frame">   _~_
+  (o o)
+  / V \
+ /(   )\
+  ^^ ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>penguin</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#34383d"></span>
+          <span class="swatch" style="--color:#7ec8e3"></span>
+          <span class="swatch" style="--color:#f2b94b"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">waddle</span>
+        <span class="tag">snow</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal penguin --variant default --heading "ZooDex" --output zoodex-penguin-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="penguin"
+      data-motion="waddle"
+      data-accent="snow"
+      style="--animal:#34383d;--accent:#7ec8e3;--secondary:#f2b94b"
+    >
+      <div class="scene">
+        <pre class="frame">    _~_
+   (o o)
+   / V \
+  /(   )\
+   ^^ ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>penguin</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#34383d"></span>
+          <span class="swatch" style="--color:#7ec8e3"></span>
+          <span class="swatch" style="--color:#f2b94b"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">waddle</span>
+        <span class="tag">snow</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal penguin --variant mirror --heading "ZooDex" --output zoodex-penguin-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="duck"
+      data-motion="wing-flap"
+      data-accent="ripples"
+      style="--animal:#d6a33b;--accent:#ed8f2f;--secondary:#6aa8c8"
+    >
+      <div class="scene">
+        <pre class="frame">   __
+&lt;(o )___
+ (    )&gt;
+  ^^ ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>duck</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d6a33b"></span>
+          <span class="swatch" style="--color:#ed8f2f"></span>
+          <span class="swatch" style="--color:#6aa8c8"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">ripples</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal duck --variant default --heading "ZooDex" --output zoodex-duck-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="duck"
+      data-motion="wing-flap"
+      data-accent="ripples"
+      style="--animal:#d6a33b;--accent:#ed8f2f;--secondary:#6aa8c8"
+    >
+      <div class="scene">
+        <pre class="frame">     __
+  ___( o)&gt;
+  &lt;(    )
+   ^^ ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>duck</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d6a33b"></span>
+          <span class="swatch" style="--color:#ed8f2f"></span>
+          <span class="swatch" style="--color:#6aa8c8"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">ripples</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal duck --variant mirror --heading "ZooDex" --output zoodex-duck-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="duck"
+      data-motion="wing-flap"
+      data-accent="ripples"
+      style="--animal:#d6a33b;--accent:#ed8f2f;--secondary:#6aa8c8"
+    >
+      <div class="scene">
+        <pre class="frame">  __
+&lt;(o )__
+ (____/
+  ~~~</pre>
+      </div>
+      <div class="name-row">
+        <h2>duck</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d6a33b"></span>
+          <span class="swatch" style="--color:#ed8f2f"></span>
+          <span class="swatch" style="--color:#6aa8c8"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">floating</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">ripples</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal duck --variant floating --heading "ZooDex" --output zoodex-duck-floating</code>
+    </article>
+<article
+      class="card"
+      data-animal="bat"
+      data-motion="wing-flap"
+      data-accent="night"
+      style="--animal:#3f3c4d;--accent:#9c8fd1;--secondary:#242331"
+    >
+      <div class="scene">
+        <pre class="frame"> /\       /\
+/  \/\_/\/  \
+   ( o o )
+    \ ^ /</pre>
+      </div>
+      <div class="name-row">
+        <h2>bat</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#3f3c4d"></span>
+          <span class="swatch" style="--color:#9c8fd1"></span>
+          <span class="swatch" style="--color:#242331"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">night</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bat --variant default --heading "ZooDex" --output zoodex-bat-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="bat"
+      data-motion="wing-flap"
+      data-accent="night"
+      style="--animal:#3f3c4d;--accent:#9c8fd1;--secondary:#242331"
+    >
+      <div class="scene">
+        <pre class="frame">  /\       /\
+ /  \/\_/\/  \
+    ( o o )
+     \ ^ /</pre>
+      </div>
+      <div class="name-row">
+        <h2>bat</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#3f3c4d"></span>
+          <span class="swatch" style="--color:#9c8fd1"></span>
+          <span class="swatch" style="--color:#242331"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">night</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal bat --variant mirror --heading "ZooDex" --output zoodex-bat-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="snail"
+      data-motion="crawl"
+      data-accent="trail"
+      style="--animal:#8a704f;--accent:#b7c26f;--secondary:#6d8a4f"
+    >
+      <div class="scene">
+        <pre class="frame">   __@
+ _/o \___
+(_____  _)
+    &#39;--&#39;</pre>
+      </div>
+      <div class="name-row">
+        <h2>snail</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8a704f"></span>
+          <span class="swatch" style="--color:#b7c26f"></span>
+          <span class="swatch" style="--color:#6d8a4f"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">crawl</span>
+        <span class="tag">trail</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal snail --variant default --heading "ZooDex" --output zoodex-snail-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="snail"
+      data-motion="crawl"
+      data-accent="trail"
+      style="--animal:#8a704f;--accent:#b7c26f;--secondary:#6d8a4f"
+    >
+      <div class="scene">
+        <pre class="frame">     @__
+  ___/ o\_
+ (_  _____)
+   &#39;--&#39;</pre>
+      </div>
+      <div class="name-row">
+        <h2>snail</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8a704f"></span>
+          <span class="swatch" style="--color:#b7c26f"></span>
+          <span class="swatch" style="--color:#6d8a4f"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">crawl</span>
+        <span class="tag">trail</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal snail --variant mirror --heading "ZooDex" --output zoodex-snail-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="dinosaur"
+      data-motion="stomp"
+      data-accent="dust"
+      style="--animal:#4f9b64;--accent:#d4a13d;--secondary:#2f6f46"
+    >
+      <div class="scene">
+        <pre class="frame">    __
+ __/o \__
+/       _)
+\_/\_/\_/
+  ^^  ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>dinosaur</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4f9b64"></span>
+          <span class="swatch" style="--color:#d4a13d"></span>
+          <span class="swatch" style="--color:#2f6f46"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">stomp</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal dinosaur --variant default --heading "ZooDex" --output zoodex-dinosaur-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="dinosaur"
+      data-motion="stomp"
+      data-accent="dust"
+      style="--animal:#4f9b64;--accent:#d4a13d;--secondary:#2f6f46"
+    >
+      <div class="scene">
+        <pre class="frame">     __
+  __/ o\__
+ (_       \
+  \_/\_/\_/
+   ^^  ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>dinosaur</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#4f9b64"></span>
+          <span class="swatch" style="--color:#d4a13d"></span>
+          <span class="swatch" style="--color:#2f6f46"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">stomp</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal dinosaur --variant mirror --heading "ZooDex" --output zoodex-dinosaur-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="kangaroo"
+      data-motion="hop"
+      data-accent="dust"
+      style="--animal:#a96c3e;--accent:#d4a36c;--secondary:#7c4c2c"
+    >
+      <div class="scene">
+        <pre class="frame">   /\_
+  (o  )
+  /|\_
+ /  __)
+/_/ U</pre>
+      </div>
+      <div class="name-row">
+        <h2>kangaroo</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#a96c3e"></span>
+          <span class="swatch" style="--color:#d4a36c"></span>
+          <span class="swatch" style="--color:#7c4c2c"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">hop</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal kangaroo --variant default --heading "ZooDex" --output zoodex-kangaroo-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="kangaroo"
+      data-motion="hop"
+      data-accent="dust"
+      style="--animal:#a96c3e;--accent:#d4a36c;--secondary:#7c4c2c"
+    >
+      <div class="scene">
+        <pre class="frame">    _/\
+   (  o)
+    _/|\
+   (__  \
+     U \_\</pre>
+      </div>
+      <div class="name-row">
+        <h2>kangaroo</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#a96c3e"></span>
+          <span class="swatch" style="--color:#d4a36c"></span>
+          <span class="swatch" style="--color:#7c4c2c"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">hop</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal kangaroo --variant mirror --heading "ZooDex" --output zoodex-kangaroo-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="kangaroo"
+      data-motion="hop"
+      data-accent="dust"
+      style="--animal:#a96c3e;--accent:#d4a36c;--secondary:#7c4c2c"
+    >
+      <div class="scene">
+        <pre class="frame">   /\_
+  (o  )
+  /|\_)
+   / /
+  (_/</pre>
+      </div>
+      <div class="name-row">
+        <h2>kangaroo</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#a96c3e"></span>
+          <span class="swatch" style="--color:#d4a36c"></span>
+          <span class="swatch" style="--color:#7c4c2c"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">joey</span>
+        <span class="tag">hop</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal kangaroo --variant joey --heading "ZooDex" --output zoodex-kangaroo-joey</code>
+    </article>
+<article
+      class="card"
+      data-animal="whale"
+      data-motion="swim"
+      data-accent="spout"
+      style="--animal:#3a7894;--accent:#9bd4e5;--secondary:#26506a"
+    >
+      <div class="scene">
+        <pre class="frame">   ____
+&lt; o  _\___
+ \_______)
+    ~~~</pre>
+      </div>
+      <div class="name-row">
+        <h2>whale</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#3a7894"></span>
+          <span class="swatch" style="--color:#9bd4e5"></span>
+          <span class="swatch" style="--color:#26506a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">swim</span>
+        <span class="tag">spout</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal whale --variant default --heading "ZooDex" --output zoodex-whale-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="whale"
+      data-motion="swim"
+      data-accent="spout"
+      style="--animal:#3a7894;--accent:#9bd4e5;--secondary:#26506a"
+    >
+      <div class="scene">
+        <pre class="frame">     ____
+  ___/_  o &gt;
+  (_______/
+     ~~~</pre>
+      </div>
+      <div class="name-row">
+        <h2>whale</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#3a7894"></span>
+          <span class="swatch" style="--color:#9bd4e5"></span>
+          <span class="swatch" style="--color:#26506a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">swim</span>
+        <span class="tag">spout</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal whale --variant mirror --heading "ZooDex" --output zoodex-whale-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="octopus"
+      data-motion="float"
+      data-accent="bubbles"
+      style="--animal:#9b6ad6;--accent:#62c3d5;--secondary:#68469a"
+    >
+      <div class="scene">
+        <pre class="frame">  .---.
+ ( o o )
+  \ ^ /
+ /| | |\</pre>
+      </div>
+      <div class="name-row">
+        <h2>octopus</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#9b6ad6"></span>
+          <span class="swatch" style="--color:#62c3d5"></span>
+          <span class="swatch" style="--color:#68469a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">float</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal octopus --variant default --heading "ZooDex" --output zoodex-octopus-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="octopus"
+      data-motion="float"
+      data-accent="bubbles"
+      style="--animal:#9b6ad6;--accent:#62c3d5;--secondary:#68469a"
+    >
+      <div class="scene">
+        <pre class="frame">   .---.
+  ( o o )
+   \ ^ /
+  /| | |\</pre>
+      </div>
+      <div class="name-row">
+        <h2>octopus</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#9b6ad6"></span>
+          <span class="swatch" style="--color:#62c3d5"></span>
+          <span class="swatch" style="--color:#68469a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">float</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal octopus --variant mirror --heading "ZooDex" --output zoodex-octopus-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="jellyfish"
+      data-motion="float"
+      data-accent="bubbles"
+      style="--animal:#c07bd8;--accent:#8cd3e8;--secondary:#8050a0"
+    >
+      <div class="scene">
+        <pre class="frame">  .---.
+ ( o o )
+  \___/
+  /| |\
+  /   \</pre>
+      </div>
+      <div class="name-row">
+        <h2>jellyfish</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#c07bd8"></span>
+          <span class="swatch" style="--color:#8cd3e8"></span>
+          <span class="swatch" style="--color:#8050a0"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">float</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal jellyfish --variant default --heading "ZooDex" --output zoodex-jellyfish-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="jellyfish"
+      data-motion="float"
+      data-accent="bubbles"
+      style="--animal:#c07bd8;--accent:#8cd3e8;--secondary:#8050a0"
+    >
+      <div class="scene">
+        <pre class="frame">   .---.
+  ( o o )
+   \___/
+   /| |\
+   /   \</pre>
+      </div>
+      <div class="name-row">
+        <h2>jellyfish</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#c07bd8"></span>
+          <span class="swatch" style="--color:#8cd3e8"></span>
+          <span class="swatch" style="--color:#8050a0"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">float</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal jellyfish --variant mirror --heading "ZooDex" --output zoodex-jellyfish-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="lizard"
+      data-motion="slither"
+      data-accent="tongue"
+      style="--animal:#6a9c4b;--accent:#d78d45;--secondary:#456a35"
+    >
+      <div class="scene">
+        <pre class="frame">   __
+ _/o )__--
+/  __  _/
+\_/  \_/</pre>
+      </div>
+      <div class="name-row">
+        <h2>lizard</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#6a9c4b"></span>
+          <span class="swatch" style="--color:#d78d45"></span>
+          <span class="swatch" style="--color:#456a35"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">slither</span>
+        <span class="tag">tongue</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal lizard --variant default --heading "ZooDex" --output zoodex-lizard-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="lizard"
+      data-motion="slither"
+      data-accent="tongue"
+      style="--animal:#6a9c4b;--accent:#d78d45;--secondary:#456a35"
+    >
+      <div class="scene">
+        <pre class="frame">      __
+ --__( o\_
+  \_  __  \
+   \_/  \_/</pre>
+      </div>
+      <div class="name-row">
+        <h2>lizard</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#6a9c4b"></span>
+          <span class="swatch" style="--color:#d78d45"></span>
+          <span class="swatch" style="--color:#456a35"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">slither</span>
+        <span class="tag">tongue</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal lizard --variant mirror --heading "ZooDex" --output zoodex-lizard-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="unicorn"
+      data-motion="prance"
+      data-accent="sparkle"
+      style="--animal:#d8d1e8;--accent:#c07bd8;--secondary:#7aa7d9"
+    >
+      <div class="scene">
+        <pre class="frame">   /\  ,
+  (o )/
+  /|\_
+  / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>unicorn</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d8d1e8"></span>
+          <span class="swatch" style="--color:#c07bd8"></span>
+          <span class="swatch" style="--color:#7aa7d9"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">prance</span>
+        <span class="tag">sparkle</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal unicorn --variant default --heading "ZooDex" --output zoodex-unicorn-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="unicorn"
+      data-motion="prance"
+      data-accent="sparkle"
+      style="--animal:#d8d1e8;--accent:#c07bd8;--secondary:#7aa7d9"
+    >
+      <div class="scene">
+        <pre class="frame">  ,  /\
+   \( o)
+    _/|\
+     / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>unicorn</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d8d1e8"></span>
+          <span class="swatch" style="--color:#c07bd8"></span>
+          <span class="swatch" style="--color:#7aa7d9"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">prance</span>
+        <span class="tag">sparkle</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal unicorn --variant mirror --heading "ZooDex" --output zoodex-unicorn-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="unicorn"
+      data-motion="prance"
+      data-accent="sparkle"
+      style="--animal:#d8d1e8;--accent:#c07bd8;--secondary:#7aa7d9"
+    >
+      <div class="scene">
+        <pre class="frame">   /\
+  &lt;o )\
+  /|\_
+  /  \</pre>
+      </div>
+      <div class="name-row">
+        <h2>unicorn</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d8d1e8"></span>
+          <span class="swatch" style="--color:#c07bd8"></span>
+          <span class="swatch" style="--color:#7aa7d9"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">proud</span>
+        <span class="tag">prance</span>
+        <span class="tag">sparkle</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal unicorn --variant proud --heading "ZooDex" --output zoodex-unicorn-proud</code>
+    </article>
+<article
+      class="card"
+      data-animal="robot-pet"
+      data-motion="blink"
+      data-accent="signal"
+      style="--animal:#68707a;--accent:#42b6ff;--secondary:#f2ba4b"
+    >
+      <div class="scene">
+        <pre class="frame">  [o_o]
+ /|___|\
+  /   \
+ /_| |_\</pre>
+      </div>
+      <div class="name-row">
+        <h2>robot pet</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#68707a"></span>
+          <span class="swatch" style="--color:#42b6ff"></span>
+          <span class="swatch" style="--color:#f2ba4b"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">blink</span>
+        <span class="tag">signal</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal robot-pet --variant default --heading "ZooDex" --output zoodex-robot-pet-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="robot-pet"
+      data-motion="blink"
+      data-accent="signal"
+      style="--animal:#68707a;--accent:#42b6ff;--secondary:#f2ba4b"
+    >
+      <div class="scene">
+        <pre class="frame">  [o_o]
+ /|___|\
+  /   \
+ /_| |_\</pre>
+      </div>
+      <div class="name-row">
+        <h2>robot pet</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#68707a"></span>
+          <span class="swatch" style="--color:#42b6ff"></span>
+          <span class="swatch" style="--color:#f2ba4b"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">blink</span>
+        <span class="tag">signal</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal robot-pet --variant mirror --heading "ZooDex" --output zoodex-robot-pet-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="axolotl"
+      data-motion="swim"
+      data-accent="bubbles"
+      style="--animal:#d982a8;--accent:#78c7d8;--secondary:#bf5e8a"
+    >
+      <div class="scene">
+        <pre class="frame"> =&lt;o_o&gt;=
+&lt; /| |\ &gt;
+   / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>axolotl</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d982a8"></span>
+          <span class="swatch" style="--color:#78c7d8"></span>
+          <span class="swatch" style="--color:#bf5e8a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">swim</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal axolotl --variant default --heading "ZooDex" --output zoodex-axolotl-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="axolotl"
+      data-motion="swim"
+      data-accent="bubbles"
+      style="--animal:#d982a8;--accent:#78c7d8;--secondary:#bf5e8a"
+    >
+      <div class="scene">
+        <pre class="frame"> =&lt;o_o&gt;=
+&lt; /| |\ &gt;
+   / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>axolotl</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d982a8"></span>
+          <span class="swatch" style="--color:#78c7d8"></span>
+          <span class="swatch" style="--color:#bf5e8a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">swim</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal axolotl --variant mirror --heading "ZooDex" --output zoodex-axolotl-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="axolotl"
+      data-motion="swim"
+      data-accent="bubbles"
+      style="--animal:#d982a8;--accent:#78c7d8;--secondary:#bf5e8a"
+    >
+      <div class="scene">
+        <pre class="frame"> =&lt;o.o&gt;=
+&lt; (   ) &gt;
+  /| |\</pre>
+      </div>
+      <div class="name-row">
+        <h2>axolotl</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d982a8"></span>
+          <span class="swatch" style="--color:#78c7d8"></span>
+          <span class="swatch" style="--color:#bf5e8a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">gills</span>
+        <span class="tag">swim</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal axolotl --variant gills --heading "ZooDex" --output zoodex-axolotl-gills</code>
+    </article>
+<article
+      class="card"
+      data-animal="masked-critter"
+      data-motion="scurry"
+      data-accent="spark"
+      style="--animal:#5d5a55;--accent:#d29b52;--secondary:#2f2f2f"
+    >
+      <div class="scene">
+        <pre class="frame"> /\_/\
+( o-o )
+ /| |\
+ /___\</pre>
+      </div>
+      <div class="name-row">
+        <h2>masked critter</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#5d5a55"></span>
+          <span class="swatch" style="--color:#d29b52"></span>
+          <span class="swatch" style="--color:#2f2f2f"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">scurry</span>
+        <span class="tag">spark</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal masked-critter --variant default --heading "ZooDex" --output zoodex-masked-critter-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="masked-critter"
+      data-motion="scurry"
+      data-accent="spark"
+      style="--animal:#5d5a55;--accent:#d29b52;--secondary:#2f2f2f"
+    >
+      <div class="scene">
+        <pre class="frame">   /\_/\
+  ( o-o )
+   /| |\
+   /___\</pre>
+      </div>
+      <div class="name-row">
+        <h2>masked critter</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#5d5a55"></span>
+          <span class="swatch" style="--color:#d29b52"></span>
+          <span class="swatch" style="--color:#2f2f2f"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">scurry</span>
+        <span class="tag">spark</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal masked-critter --variant mirror --heading "ZooDex" --output zoodex-masked-critter-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="masked-critter"
+      data-motion="scurry"
+      data-accent="spark"
+      style="--animal:#5d5a55;--accent:#d29b52;--secondary:#2f2f2f"
+    >
+      <div class="scene">
+        <pre class="frame"> /\_/\
+(=o-o=)
+ /| |\
+ /___\</pre>
+      </div>
+      <div class="name-row">
+        <h2>masked critter</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#5d5a55"></span>
+          <span class="swatch" style="--color:#d29b52"></span>
+          <span class="swatch" style="--color:#2f2f2f"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">bandit</span>
+        <span class="tag">scurry</span>
+        <span class="tag">spark</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal masked-critter --variant bandit --heading "ZooDex" --output zoodex-masked-critter-bandit</code>
+    </article>
+<article
+      class="card"
+      data-animal="horse"
+      data-motion="prance"
+      data-accent="dust"
+      style="--animal:#8a5832;--accent:#c48a4d;--secondary:#563821"
+    >
+      <div class="scene">
+        <pre class="frame">   ,_)
+  / oo\
+ / /|__)
+   / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>horse</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8a5832"></span>
+          <span class="swatch" style="--color:#c48a4d"></span>
+          <span class="swatch" style="--color:#563821"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">prance</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal horse --variant default --heading "ZooDex" --output zoodex-horse-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="horse"
+      data-motion="prance"
+      data-accent="dust"
+      style="--animal:#8a5832;--accent:#c48a4d;--secondary:#563821"
+    >
+      <div class="scene">
+        <pre class="frame">    (_,
+   /oo \
+  (__|\ \
+    / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>horse</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8a5832"></span>
+          <span class="swatch" style="--color:#c48a4d"></span>
+          <span class="swatch" style="--color:#563821"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">prance</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal horse --variant mirror --heading "ZooDex" --output zoodex-horse-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="horse"
+      data-motion="prance"
+      data-accent="dust"
+      style="--animal:#8a5832;--accent:#c48a4d;--secondary:#563821"
+    >
+      <div class="scene">
+        <pre class="frame">   ,_)
+  / oo\
+ /#/|__)
+   / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>horse</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8a5832"></span>
+          <span class="swatch" style="--color:#c48a4d"></span>
+          <span class="swatch" style="--color:#563821"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mane</span>
+        <span class="tag">prance</span>
+        <span class="tag">dust</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal horse --variant mane --heading "ZooDex" --output zoodex-horse-mane</code>
+    </article>
+<article
+      class="card"
+      data-animal="seal"
+      data-motion="slide"
+      data-accent="splash"
+      style="--animal:#6f7882;--accent:#8fd0df;--secondary:#505860"
+    >
+      <div class="scene">
+        <pre class="frame">    __
+  _(o )_
+ /_____/
+   ~~~</pre>
+      </div>
+      <div class="name-row">
+        <h2>seal</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#6f7882"></span>
+          <span class="swatch" style="--color:#8fd0df"></span>
+          <span class="swatch" style="--color:#505860"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">slide</span>
+        <span class="tag">splash</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal seal --variant default --heading "ZooDex" --output zoodex-seal-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="seal"
+      data-motion="slide"
+      data-accent="splash"
+      style="--animal:#6f7882;--accent:#8fd0df;--secondary:#505860"
+    >
+      <div class="scene">
+        <pre class="frame">    __
+  _( o)_
+  \_____\
+    ~~~</pre>
+      </div>
+      <div class="name-row">
+        <h2>seal</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#6f7882"></span>
+          <span class="swatch" style="--color:#8fd0df"></span>
+          <span class="swatch" style="--color:#505860"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">slide</span>
+        <span class="tag">splash</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal seal --variant mirror --heading "ZooDex" --output zoodex-seal-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="squid"
+      data-motion="float"
+      data-accent="bubbles"
+      style="--animal:#8f6bd8;--accent:#72c9d8;--secondary:#5a3f9a"
+    >
+      <div class="scene">
+        <pre class="frame">   /\
+  (oo)
+  /||\
+  /||\</pre>
+      </div>
+      <div class="name-row">
+        <h2>squid</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8f6bd8"></span>
+          <span class="swatch" style="--color:#72c9d8"></span>
+          <span class="swatch" style="--color:#5a3f9a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">float</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal squid --variant default --heading "ZooDex" --output zoodex-squid-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="squid"
+      data-motion="float"
+      data-accent="bubbles"
+      style="--animal:#8f6bd8;--accent:#72c9d8;--secondary:#5a3f9a"
+    >
+      <div class="scene">
+        <pre class="frame">    /\
+   (oo)
+   /||\
+   /||\</pre>
+      </div>
+      <div class="name-row">
+        <h2>squid</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8f6bd8"></span>
+          <span class="swatch" style="--color:#72c9d8"></span>
+          <span class="swatch" style="--color:#5a3f9a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">float</span>
+        <span class="tag">bubbles</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal squid --variant mirror --heading "ZooDex" --output zoodex-squid-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="goat"
+      data-motion="head-bob"
+      data-accent="grass"
+      style="--animal:#b7aa94;--accent:#d9b56f;--secondary:#6d6255"
+    >
+      <div class="scene">
+        <pre class="frame"> /\ /\
+( o.o )
+  /Y\
+ /| |\
+  / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>goat</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#b7aa94"></span>
+          <span class="swatch" style="--color:#d9b56f"></span>
+          <span class="swatch" style="--color:#6d6255"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">head-bob</span>
+        <span class="tag">grass</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal goat --variant default --heading "ZooDex" --output zoodex-goat-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="goat"
+      data-motion="head-bob"
+      data-accent="grass"
+      style="--animal:#b7aa94;--accent:#d9b56f;--secondary:#6d6255"
+    >
+      <div class="scene">
+        <pre class="frame">   /\ /\
+  ( o.o )
+    /Y\
+   /| |\
+    / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>goat</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#b7aa94"></span>
+          <span class="swatch" style="--color:#d9b56f"></span>
+          <span class="swatch" style="--color:#6d6255"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">head-bob</span>
+        <span class="tag">grass</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal goat --variant mirror --heading "ZooDex" --output zoodex-goat-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="cow"
+      data-motion="chew"
+      data-accent="grass"
+      style="--animal:#3f3f3f;--accent:#d9b56f;--secondary:#ffffff"
+    >
+      <div class="scene">
+        <pre class="frame">  (__ )
+ (oo  )
+/|  |\
+ /----\</pre>
+      </div>
+      <div class="name-row">
+        <h2>cow</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#3f3f3f"></span>
+          <span class="swatch" style="--color:#d9b56f"></span>
+          <span class="swatch" style="--color:#ffffff"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">chew</span>
+        <span class="tag">grass</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal cow --variant default --heading "ZooDex" --output zoodex-cow-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="cow"
+      data-motion="chew"
+      data-accent="grass"
+      style="--animal:#3f3f3f;--accent:#d9b56f;--secondary:#ffffff"
+    >
+      <div class="scene">
+        <pre class="frame">   ( __)
+   (  oo)
+    /|  |\
+   /----\</pre>
+      </div>
+      <div class="name-row">
+        <h2>cow</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#3f3f3f"></span>
+          <span class="swatch" style="--color:#d9b56f"></span>
+          <span class="swatch" style="--color:#ffffff"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">chew</span>
+        <span class="tag">grass</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal cow --variant mirror --heading "ZooDex" --output zoodex-cow-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="cow"
+      data-motion="chew"
+      data-accent="grass"
+      style="--animal:#3f3f3f;--accent:#d9b56f;--secondary:#ffffff"
+    >
+      <div class="scene">
+        <pre class="frame">  (__ )
+ (oo  )
+/|o |\
+ /----\</pre>
+      </div>
+      <div class="name-row">
+        <h2>cow</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#3f3f3f"></span>
+          <span class="swatch" style="--color:#d9b56f"></span>
+          <span class="swatch" style="--color:#ffffff"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">spotted</span>
+        <span class="tag">chew</span>
+        <span class="tag">grass</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal cow --variant spotted --heading "ZooDex" --output zoodex-cow-spotted</code>
+    </article>
+<article
+      class="card"
+      data-animal="pig"
+      data-motion="wiggle"
+      data-accent="mud"
+      style="--animal:#d98a9d;--accent:#c45e73;--secondary:#f0b0bd"
+    >
+      <div class="scene">
+        <pre class="frame">  _._
+ (o o)
+  (oo)
+ /| |\</pre>
+      </div>
+      <div class="name-row">
+        <h2>pig</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d98a9d"></span>
+          <span class="swatch" style="--color:#c45e73"></span>
+          <span class="swatch" style="--color:#f0b0bd"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">wiggle</span>
+        <span class="tag">mud</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal pig --variant default --heading "ZooDex" --output zoodex-pig-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="pig"
+      data-motion="wiggle"
+      data-accent="mud"
+      style="--animal:#d98a9d;--accent:#c45e73;--secondary:#f0b0bd"
+    >
+      <div class="scene">
+        <pre class="frame">     _._
+    (o o)
+    (oo)
+    /| |\</pre>
+      </div>
+      <div class="name-row">
+        <h2>pig</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d98a9d"></span>
+          <span class="swatch" style="--color:#c45e73"></span>
+          <span class="swatch" style="--color:#f0b0bd"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">wiggle</span>
+        <span class="tag">mud</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal pig --variant mirror --heading "ZooDex" --output zoodex-pig-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="sheep"
+      data-motion="bounce"
+      data-accent="puff"
+      style="--animal:#d8d2c4;--accent:#7f746c;--secondary:#f3efe6"
+    >
+      <div class="scene">
+        <pre class="frame"> (oooo)
+( o.o )
+(_____)
+ ^^  ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>sheep</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d8d2c4"></span>
+          <span class="swatch" style="--color:#7f746c"></span>
+          <span class="swatch" style="--color:#f3efe6"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">bounce</span>
+        <span class="tag">puff</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal sheep --variant default --heading "ZooDex" --output zoodex-sheep-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="sheep"
+      data-motion="bounce"
+      data-accent="puff"
+      style="--animal:#d8d2c4;--accent:#7f746c;--secondary:#f3efe6"
+    >
+      <div class="scene">
+        <pre class="frame">   (oooo)
+   ( o.o )
+   (_____)
+   ^^  ^^</pre>
+      </div>
+      <div class="name-row">
+        <h2>sheep</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d8d2c4"></span>
+          <span class="swatch" style="--color:#7f746c"></span>
+          <span class="swatch" style="--color:#f3efe6"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">bounce</span>
+        <span class="tag">puff</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal sheep --variant mirror --heading "ZooDex" --output zoodex-sheep-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="chicken"
+      data-motion="peck"
+      data-accent="grain"
+      style="--animal:#d9a43a;--accent:#c7472f;--secondary:#f1d06a"
+    >
+      <div class="scene">
+        <pre class="frame">   __
+ &lt;(o )
+  /|\
+  / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>chicken</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d9a43a"></span>
+          <span class="swatch" style="--color:#c7472f"></span>
+          <span class="swatch" style="--color:#f1d06a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">peck</span>
+        <span class="tag">grain</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal chicken --variant default --heading "ZooDex" --output zoodex-chicken-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="chicken"
+      data-motion="peck"
+      data-accent="grain"
+      style="--animal:#d9a43a;--accent:#c7472f;--secondary:#f1d06a"
+    >
+      <div class="scene">
+        <pre class="frame">     __
+    ( o)&gt;
+     /|\
+     / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>chicken</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#d9a43a"></span>
+          <span class="swatch" style="--color:#c7472f"></span>
+          <span class="swatch" style="--color:#f1d06a"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">peck</span>
+        <span class="tag">grain</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal chicken --variant mirror --heading "ZooDex" --output zoodex-chicken-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="parrot"
+      data-motion="wing-flap"
+      data-accent="air"
+      style="--animal:#2f9a71;--accent:#d34e3f;--secondary:#f2c14e"
+    >
+      <div class="scene">
+        <pre class="frame">   __
+ &lt;(o )&gt;
+  /|\
+  / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>parrot</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#2f9a71"></span>
+          <span class="swatch" style="--color:#d34e3f"></span>
+          <span class="swatch" style="--color:#f2c14e"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">air</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal parrot --variant default --heading "ZooDex" --output zoodex-parrot-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="parrot"
+      data-motion="wing-flap"
+      data-accent="air"
+      style="--animal:#2f9a71;--accent:#d34e3f;--secondary:#f2c14e"
+    >
+      <div class="scene">
+        <pre class="frame">     __
+   &lt;( o)&gt;
+     /|\
+     / \</pre>
+      </div>
+      <div class="name-row">
+        <h2>parrot</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#2f9a71"></span>
+          <span class="swatch" style="--color:#d34e3f"></span>
+          <span class="swatch" style="--color:#f2c14e"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">wing-flap</span>
+        <span class="tag">air</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal parrot --variant mirror --heading "ZooDex" --output zoodex-parrot-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="koala"
+      data-motion="blink"
+      data-accent="leaf"
+      style="--animal:#7d8588;--accent:#b5bec0;--secondary:#4f5558"
+    >
+      <div class="scene">
+        <pre class="frame"> ( )_( )
+(  o o  )
+ \  O  /
+  /| |\</pre>
+      </div>
+      <div class="name-row">
+        <h2>koala</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#7d8588"></span>
+          <span class="swatch" style="--color:#b5bec0"></span>
+          <span class="swatch" style="--color:#4f5558"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">blink</span>
+        <span class="tag">leaf</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal koala --variant default --heading "ZooDex" --output zoodex-koala-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="koala"
+      data-motion="blink"
+      data-accent="leaf"
+      style="--animal:#7d8588;--accent:#b5bec0;--secondary:#4f5558"
+    >
+      <div class="scene">
+        <pre class="frame">  ( )_( )
+ (  o o  )
+  \  O  /
+   /| |\</pre>
+      </div>
+      <div class="name-row">
+        <h2>koala</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#7d8588"></span>
+          <span class="swatch" style="--color:#b5bec0"></span>
+          <span class="swatch" style="--color:#4f5558"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">blink</span>
+        <span class="tag">leaf</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal koala --variant mirror --heading "ZooDex" --output zoodex-koala-mirror</code>
+    </article>
+<article
+      class="card"
+      data-animal="sloth"
+      data-motion="slow-wave"
+      data-accent="leaf"
+      style="--animal:#8b7356;--accent:#b7a27e;--secondary:#5f503d"
+    >
+      <div class="scene">
+        <pre class="frame">  (o.o)
+ _/| |\_
+   | |
+  /   \</pre>
+      </div>
+      <div class="name-row">
+        <h2>sloth</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8b7356"></span>
+          <span class="swatch" style="--color:#b7a27e"></span>
+          <span class="swatch" style="--color:#5f503d"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">default</span>
+        <span class="tag">slow-wave</span>
+        <span class="tag">leaf</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal sloth --variant default --heading "ZooDex" --output zoodex-sloth-default</code>
+    </article>
+<article
+      class="card"
+      data-animal="sloth"
+      data-motion="slow-wave"
+      data-accent="leaf"
+      style="--animal:#8b7356;--accent:#b7a27e;--secondary:#5f503d"
+    >
+      <div class="scene">
+        <pre class="frame">   (o.o)
+  _/| |\_
+    | |
+   /   \</pre>
+      </div>
+      <div class="name-row">
+        <h2>sloth</h2>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="--color:#8b7356"></span>
+          <span class="swatch" style="--color:#b7a27e"></span>
+          <span class="swatch" style="--color:#5f503d"></span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">mirror</span>
+        <span class="tag">slow-wave</span>
+        <span class="tag">leaf</span>
+      </div>
+      <code>node skills/ascii-animal-hyperframes/scripts/create-ascii-animal.mjs --animal sloth --variant mirror --heading "ZooDex" --output zoodex-sloth-mirror</code>
+    </article>
+    </main>
+  </body>
+</html>

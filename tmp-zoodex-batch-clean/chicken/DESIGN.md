@@ -1,0 +1,26 @@
+# ZooDex Chicken Design
+
+## Style Prompt
+
+Sparse developer-event ASCII title-card composition with a compact #d9a43a ASCII chicken above the headline, animal-specific grain accents, generous negative space, and precise typographic spacing.
+
+## Colors
+
+- Canvas: #050505
+- Ink: #d8e9ff
+- Animal: #d9a43a
+- Accent: #c7472f
+- Secondary: #f1d06a
+
+## Motion
+
+- Animal motion: peck
+- Accent behavior: grain
+- Shape variant: default
+
+## What NOT to Do
+
+- Do not use gradients, terminal-rain effects, or noisy glitch animation.
+- Do not let frame changes resize or shift the layout.
+- Do not add image assets for the animal.
+- Do not overcrowd the hero; keep the ASCII scene smaller than the heading.

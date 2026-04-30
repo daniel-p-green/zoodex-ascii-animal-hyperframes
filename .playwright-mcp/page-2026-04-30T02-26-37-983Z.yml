@@ -1,0 +1,307 @@
+- generic [active] [ref=e1]:
+  - banner:
+    - generic [ref=e2]:
+      - link "Skip to main content":
+        - /url: "#main"
+      - generic [ref=e4]:
+        - link "OpenAI Home" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img [ref=e7]
+        - generic [ref=e9]:
+          - navigation "Main Navigation" [ref=e11]:
+            - list [ref=e12]:
+              - listitem [ref=e13]:
+                - link "Research" [ref=e14] [cursor=pointer]:
+                  - /url: /research/index/
+                  - generic [ref=e16]: Research
+                - button "Research menu"
+              - listitem [ref=e17]:
+                - button "Products" [ref=e18] [cursor=pointer]:
+                  - generic [ref=e20]: Products
+                - button "Products menu"
+              - listitem [ref=e21]:
+                - link "Business" [ref=e22] [cursor=pointer]:
+                  - /url: /business/
+                  - generic [ref=e24]: Business
+                - button "Business menu"
+              - listitem [ref=e25]:
+                - link "Developers" [ref=e26] [cursor=pointer]:
+                  - /url: /api/
+                  - generic [ref=e28]: Developers
+                - button "Developers menu"
+              - listitem [ref=e29]:
+                - link "Company" [ref=e30] [cursor=pointer]:
+                  - /url: /about/
+                  - generic [ref=e32]: Company
+                - button "Company menu"
+              - listitem [ref=e33]:
+                - link "Foundation (opens in a new window)" [ref=e34] [cursor=pointer]:
+                  - /url: https://openaifoundation.org
+                  - generic [ref=e36]: Foundation
+                  - generic [ref=e37]: (opens in a new window)
+          - generic [ref=e39]:
+            - button "Open Search" [ref=e41] [cursor=pointer]:
+              - img [ref=e42]
+            - button "Close Search" [ref=e44] [cursor=pointer]:
+              - img [ref=e45]
+          - generic [ref=e48]:
+            - button "Log in" [ref=e49] [cursor=pointer]:
+              - text: Log in
+              - img [ref=e50]
+            - link "Try ChatGPT (opens in a new window)" [ref=e52] [cursor=pointer]:
+              - /url: https://chatgpt.com/
+              - text: Try ChatGPT
+              - img [ref=e53]
+              - generic [ref=e55]: (opens in a new window)
+  - generic [ref=e56]:
+    - main [ref=e57]:
+      - generic [ref=e58]: OpenAI
+      - generic [ref=e59]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - img
+          - heading "Announcing OpenAI DevDay 2026" [level=1] [ref=e67]
+          - paragraph [ref=e69]: Save the date for September 29th in San Francisco.
+        - generic [ref=e72]:
+          - generic [ref=e74]:
+            - paragraph [ref=e75]: Our biggest event of the year is back.
+            - paragraph [ref=e76]: Sign up to be notified when applications are open.
+          - generic [ref=e79]:
+            - generic [ref=e81]:
+              - generic [ref=e83]: Email *
+              - textbox "Email *" [ref=e85]
+            - generic [ref=e86]:
+              - paragraph [ref=e87]: By pressing submit, you agree that OpenAl may send you email reminders about OpenAI DevDay.
+              - paragraph [ref=e88]:
+                - generic [ref=e89]: You can unsubscribe at any time. Information provided will be subject to our
+                - link "Privacy Policy" [ref=e90] [cursor=pointer]:
+                  - /url: /policies/privacy-policy/
+                - text: .
+            - button "Submit" [disabled] [ref=e91]
+    - contentinfo [ref=e93]:
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - heading "Our Research" [level=2] [ref=e98]
+            - list [ref=e99]:
+              - listitem [ref=e100]:
+                - link "Research Index" [ref=e101] [cursor=pointer]:
+                  - /url: /research/index/
+              - listitem [ref=e102]:
+                - link "Research Overview" [ref=e103] [cursor=pointer]:
+                  - /url: /research/
+              - listitem [ref=e104]:
+                - link "Research Residency" [ref=e105] [cursor=pointer]:
+                  - /url: /residency/
+              - listitem [ref=e106]:
+                - link "Economic Research" [ref=e107] [cursor=pointer]:
+                  - /url: /signals/
+          - generic [ref=e108]:
+            - heading "Latest Advancements" [level=2] [ref=e109]
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - link "GPT-5.5" [ref=e112] [cursor=pointer]:
+                  - /url: /index/introducing-gpt-5-5/
+              - listitem [ref=e113]:
+                - link "GPT-5.4" [ref=e114] [cursor=pointer]:
+                  - /url: /index/introducing-gpt-5-4/
+              - listitem [ref=e115]:
+                - link "GPT-5.3 Instant" [ref=e116] [cursor=pointer]:
+                  - /url: /index/gpt-5-3-instant/
+              - listitem [ref=e117]:
+                - link "GPT-5.3-Codex" [ref=e118] [cursor=pointer]:
+                  - /url: /index/introducing-gpt-5-3-codex/
+          - generic [ref=e119]:
+            - heading "Safety" [level=2] [ref=e120]
+            - list [ref=e121]:
+              - listitem [ref=e122]:
+                - link "Safety Approach" [ref=e123] [cursor=pointer]:
+                  - /url: /safety/
+              - listitem [ref=e124]:
+                - link "Security & Privacy" [ref=e125] [cursor=pointer]:
+                  - /url: /security-and-privacy/
+              - listitem [ref=e126]:
+                - link "Trust & Transparency" [ref=e127] [cursor=pointer]:
+                  - /url: /trust-and-transparency/
+        - generic [ref=e128]:
+          - generic [ref=e129]:
+            - heading "ChatGPT" [level=2] [ref=e130]
+            - list [ref=e131]:
+              - listitem [ref=e132]:
+                - link "Explore ChatGPT (opens in a new window)" [ref=e133] [cursor=pointer]:
+                  - /url: https://chatgpt.com/overview
+                  - text: Explore ChatGPT
+                  - img [ref=e134]
+                  - generic [ref=e136]: (opens in a new window)
+              - listitem [ref=e137]:
+                - link "Business" [ref=e138] [cursor=pointer]:
+                  - /url: https://chatgpt.com/business/business-plan
+              - listitem [ref=e139]:
+                - link "Enterprise" [ref=e140] [cursor=pointer]:
+                  - /url: https://chatgpt.com/business/enterprise
+              - listitem [ref=e141]:
+                - link "Education" [ref=e142] [cursor=pointer]:
+                  - /url: https://chatgpt.com/business/education
+              - listitem [ref=e143]:
+                - link "Pricing (opens in a new window)" [ref=e144] [cursor=pointer]:
+                  - /url: https://chatgpt.com/pricing
+                  - text: Pricing
+                  - img [ref=e145]
+                  - generic [ref=e147]: (opens in a new window)
+              - listitem [ref=e148]:
+                - link "Download (opens in a new window)" [ref=e149] [cursor=pointer]:
+                  - /url: https://chatgpt.com/download
+                  - text: Download
+                  - img [ref=e150]
+                  - generic [ref=e152]: (opens in a new window)
+          - generic [ref=e153]:
+            - heading "API Platform" [level=2] [ref=e154]
+            - list [ref=e155]:
+              - listitem [ref=e156]:
+                - link "Platform Overview" [ref=e157] [cursor=pointer]:
+                  - /url: /api/
+              - listitem [ref=e158]:
+                - link "Pricing" [ref=e159] [cursor=pointer]:
+                  - /url: /api/pricing/
+              - listitem [ref=e160]:
+                - link "API log in (opens in a new window)" [ref=e161] [cursor=pointer]:
+                  - /url: https://platform.openai.com/login
+                  - text: API log in
+                  - img [ref=e162]
+                  - generic [ref=e164]: (opens in a new window)
+              - listitem [ref=e165]:
+                - link "Documentation (opens in a new window)" [ref=e166] [cursor=pointer]:
+                  - /url: https://developers.openai.com/api/docs
+                  - text: Documentation
+                  - img [ref=e167]
+                  - generic [ref=e169]: (opens in a new window)
+              - listitem [ref=e170]:
+                - link "Developer Forum (opens in a new window)" [ref=e171] [cursor=pointer]:
+                  - /url: https://community.openai.com/
+                  - text: Developer Forum
+                  - img [ref=e172]
+                  - generic [ref=e174]: (opens in a new window)
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - heading "For Business" [level=2] [ref=e177]
+            - list [ref=e178]:
+              - listitem [ref=e179]:
+                - link "Business Overview" [ref=e180] [cursor=pointer]:
+                  - /url: /business/
+              - listitem [ref=e181]:
+                - link "Solutions" [ref=e182] [cursor=pointer]:
+                  - /url: /solutions/
+              - listitem [ref=e183]:
+                - link "Contact Sales" [ref=e184] [cursor=pointer]:
+                  - /url: /contact-sales/
+          - generic [ref=e185]:
+            - heading "Company" [level=2] [ref=e186]
+            - list [ref=e187]:
+              - listitem [ref=e188]:
+                - link "About Us" [ref=e189] [cursor=pointer]:
+                  - /url: /about/
+              - listitem [ref=e190]:
+                - link "Our Charter" [ref=e191] [cursor=pointer]:
+                  - /url: /charter/
+              - listitem [ref=e192]:
+                - link "Foundation (opens in a new window)" [ref=e193] [cursor=pointer]:
+                  - /url: https://openaifoundation.org
+                  - text: Foundation
+                  - img [ref=e194]
+                  - generic [ref=e196]: (opens in a new window)
+              - listitem [ref=e197]:
+                - link "Careers" [ref=e198] [cursor=pointer]:
+                  - /url: /careers/
+              - listitem [ref=e199]:
+                - link "Brand" [ref=e200] [cursor=pointer]:
+                  - /url: /brand/
+          - generic [ref=e201]:
+            - heading "Support" [level=2] [ref=e202]
+            - list [ref=e203]:
+              - listitem [ref=e204]:
+                - link "Help Center (opens in a new window)" [ref=e205] [cursor=pointer]:
+                  - /url: https://help.openai.com/
+                  - text: Help Center
+                  - img [ref=e206]
+                  - generic [ref=e208]: (opens in a new window)
+          - generic [ref=e209]:
+            - heading "More" [level=2] [ref=e210]
+            - list [ref=e211]:
+              - listitem [ref=e212]:
+                - link "News" [ref=e213] [cursor=pointer]:
+                  - /url: /news/
+              - listitem [ref=e214]:
+                - link "Stories" [ref=e215] [cursor=pointer]:
+                  - /url: /stories/
+              - listitem [ref=e216]:
+                - link "Academy" [ref=e217] [cursor=pointer]:
+                  - /url: /academy/
+              - listitem [ref=e218]:
+                - link "Livestreams" [ref=e219] [cursor=pointer]:
+                  - /url: /live/
+              - listitem [ref=e220]:
+                - link "Podcast" [ref=e221] [cursor=pointer]:
+                  - /url: /podcast/
+              - listitem [ref=e222]:
+                - link "RSS" [ref=e223] [cursor=pointer]:
+                  - /url: https://openai.com/news/rss.xml
+        - generic [ref=e225]:
+          - heading "Terms & Policies" [level=2] [ref=e226]
+          - list [ref=e227]:
+            - listitem [ref=e228]:
+              - link "Terms of Use" [ref=e229] [cursor=pointer]:
+                - /url: /policies/terms-of-use/
+            - listitem [ref=e230]:
+              - link "Privacy Policy" [ref=e231] [cursor=pointer]:
+                - /url: /policies/privacy-policy/
+            - listitem [ref=e232]:
+              - link "Other Policies" [ref=e233] [cursor=pointer]:
+                - /url: /policies/
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - link "X" [ref=e236] [cursor=pointer]:
+            - /url: https://x.com/OpenAI
+            - img [ref=e237]
+            - generic [ref=e239]: (opens in a new window)
+          - link "YouTube" [ref=e240] [cursor=pointer]:
+            - /url: https://www.youtube.com/OpenAI
+            - img [ref=e241]
+            - generic [ref=e243]: (opens in a new window)
+          - link "LinkedIn" [ref=e244] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/openai
+            - img [ref=e245]
+            - generic [ref=e247]: (opens in a new window)
+          - link "GitHub" [ref=e248] [cursor=pointer]:
+            - /url: https://github.com/openai
+            - img [ref=e249]
+            - generic [ref=e251]: (opens in a new window)
+          - link "Instagram" [ref=e252] [cursor=pointer]:
+            - /url: https://www.instagram.com/openai/
+            - img [ref=e253]
+            - generic [ref=e255]: (opens in a new window)
+          - link "TikTok" [ref=e256] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@openai
+            - img [ref=e257]
+            - generic [ref=e259]: (opens in a new window)
+          - link "Discord" [ref=e260] [cursor=pointer]:
+            - /url: https://discord.gg/openai
+            - img [ref=e261]
+            - generic [ref=e263]: (opens in a new window)
+        - generic [ref=e264]:
+          - generic [ref=e265]: OpenAI © 2015–2026
+          - button "Manage Cookies" [ref=e266] [cursor=pointer]
+        - generic [ref=e267]:
+          - button "Change language" [ref=e268] [cursor=pointer]:
+            - generic [ref=e269]:
+              - img [ref=e270]
+              - generic [ref=e273]:
+                - text: English
+                - generic [ref=e274]: United States
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - textbox "Search locales by name or region":
+                      - /placeholder: Search
