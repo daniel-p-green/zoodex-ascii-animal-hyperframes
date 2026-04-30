@@ -2,3 +2,6 @@
 .playwright-mcp/
 node_modules/
 renders/
+/tmp-*/
+/zoodex-*/
+/zoodex-gallery*.png

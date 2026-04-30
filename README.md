@@ -2,12 +2,16 @@
 
 A Codex skill for generating animated ASCII animal title-card compositions as HyperFrames projects.
 
+![ZooDex ASCII gallery](docs/assets/zoodex-gallery.png)
+
 The main skill lives at `skills/ascii-animal-hyperframes/` and includes deterministic scripts for:
 
 - creating one ASCII animal HyperFrames project
 - generating every bundled animal
 - generating every animal variant
 - building a local HTML gallery/contact sheet
+
+Generated HyperFrames projects and renders are intentionally ignored. The repo should stay focused on the reusable skill, scripts, reference notes, and lightweight preview assets.
 
 ## Quick Start
 
@@ -41,3 +45,16 @@ node skills/ascii-animal-hyperframes/scripts/create-ascii-gallery.mjs \
 ## Skill
 
 See `skills/ascii-animal-hyperframes/SKILL.md` for the full workflow, composition rules, art direction, and rendering commands.
+
+## Repository Layout
+
+```text
+skills/ascii-animal-hyperframes/
+  SKILL.md
+  references/animal-patterns.md
+  scripts/animal-library.mjs
+  scripts/create-ascii-animal.mjs
+  scripts/create-ascii-gallery.mjs
+docs/assets/
+  zoodex-gallery.png
+```
