@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #2f9a71 ASCII parrot above the headline, animal-specific air accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #2f9a71 ASCII parrot above the headline, animal-specific air accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

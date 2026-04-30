@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #7b5b3e ASCII owl above the headline, animal-specific stars accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #7b5b3e ASCII owl above the headline, animal-specific stars accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

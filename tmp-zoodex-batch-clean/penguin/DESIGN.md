@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #34383d ASCII penguin above the headline, animal-specific snow accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #34383d ASCII penguin above the headline, animal-specific snow accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

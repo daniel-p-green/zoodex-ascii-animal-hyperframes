@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #7d8588 ASCII koala above the headline, animal-specific leaf accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #7d8588 ASCII koala above the headline, animal-specific leaf accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

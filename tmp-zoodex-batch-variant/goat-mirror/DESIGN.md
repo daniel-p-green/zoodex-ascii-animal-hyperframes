@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #b7aa94 ASCII goat above the headline, animal-specific grass accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #b7aa94 ASCII goat above the headline, animal-specific grass accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

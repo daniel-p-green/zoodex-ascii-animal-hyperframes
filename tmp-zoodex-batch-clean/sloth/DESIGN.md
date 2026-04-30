@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #8b7356 ASCII sloth above the headline, animal-specific leaf accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #8b7356 ASCII sloth above the headline, animal-specific leaf accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

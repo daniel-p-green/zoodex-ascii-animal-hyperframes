@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #8b5a2b ASCII dog above the headline, animal-specific bone accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #8b5a2b ASCII dog above the headline, animal-specific bone accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

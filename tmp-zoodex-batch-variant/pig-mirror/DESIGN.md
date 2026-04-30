@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #d98a9d ASCII pig above the headline, animal-specific mud accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #d98a9d ASCII pig above the headline, animal-specific mud accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #3a7894 ASCII whale above the headline, animal-specific spout accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #3a7894 ASCII whale above the headline, animal-specific spout accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

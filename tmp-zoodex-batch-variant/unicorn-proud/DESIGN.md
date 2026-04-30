@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #d8d1e8 ASCII unicorn above the headline, animal-specific sparkle accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #d8d1e8 ASCII unicorn above the headline, animal-specific sparkle accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

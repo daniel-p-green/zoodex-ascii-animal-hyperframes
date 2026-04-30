@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #d9a43a ASCII chicken above the headline, animal-specific grain accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #d9a43a ASCII chicken above the headline, animal-specific grain accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

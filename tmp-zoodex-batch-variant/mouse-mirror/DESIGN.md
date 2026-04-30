@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #8d8f92 ASCII mouse above the headline, animal-specific crumbs accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #8d8f92 ASCII mouse above the headline, animal-specific crumbs accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

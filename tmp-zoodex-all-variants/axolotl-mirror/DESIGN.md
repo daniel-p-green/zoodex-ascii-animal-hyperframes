@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #d982a8 ASCII axolotl above the headline, animal-specific bubbles accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #d982a8 ASCII axolotl above the headline, animal-specific bubbles accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

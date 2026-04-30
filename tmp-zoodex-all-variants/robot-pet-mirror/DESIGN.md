@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #68707a ASCII robot-pet above the headline, animal-specific signal accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #68707a ASCII robot-pet above the headline, animal-specific signal accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

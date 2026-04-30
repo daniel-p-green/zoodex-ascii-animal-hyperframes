@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #5d5a55 ASCII masked-critter above the headline, animal-specific spark accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #5d5a55 ASCII masked-critter above the headline, animal-specific spark accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

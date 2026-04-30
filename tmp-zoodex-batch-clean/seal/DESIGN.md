@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #6f7882 ASCII seal above the headline, animal-specific splash accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #6f7882 ASCII seal above the headline, animal-specific splash accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

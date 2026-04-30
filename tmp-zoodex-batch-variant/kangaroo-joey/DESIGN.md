@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #a96c3e ASCII kangaroo above the headline, animal-specific dust accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #a96c3e ASCII kangaroo above the headline, animal-specific dust accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

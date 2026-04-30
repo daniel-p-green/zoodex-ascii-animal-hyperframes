@@ -1,555 +1,255 @@
 ZooDex ASCII Zoo
-40 animals / 91 variants
+40 recognizable animals
 
-FROG / default
+FROG
    @..@
   (----)
- (  ==  )
+ (  \/  )
 /(  --  )\
   ^^  ^^
 
-FROG / mirror
-   @..@
-  (----)
- (  ==  )
-/(  --  )\
-  ^^  ^^
-
-CAT / default
+CAT
  /\_/\
 ( o.o )~~
  > ^ <
  /   \
 
-CAT / mirror
-    /\_/\
- ~~( o.o )
-    > ^ <
-    /   \
-
-DOG / default
+DOG
  / \__/\
 (  o.o )~
  /  ^  \
 /_|___|_\
   U   U
 
-DOG / mirror
-  /\__/ \
- ~( o.o  )
-  /  ^  \
- /_|___|_\
-   U   U
-
-DOG / puppy
- /\_/\
-( o.o )
-/  ^  \
- U---U
-
-BIRD / default
-  ,_
- <(o )>
-  /|\
+BIRD
+   ,_
+ __(o)>
+\_  )
   ^^
 
-BIRD / mirror
-      _,
-   <( o)>
-     /|\
-      ^^
-
-BIRD / perched
-  __
- <(o )
- /)__)
-  ||
-
-RABBIT / default
+RABBIT
  (\_/)
  (o.o)
  /| |\
 c(_ _)
 
-RABBIT / mirror
-   (\_/)
-   (o.o)
-   /| |\
-   (_ _)c
-
-RABBIT / sitting
- (\_/)
- (o.o)
-c(")(")
-
-OWL / default
+OWL
   ,___,
  {o,o}
  /)__)\
   " "
 
-OWL / mirror
-  ,___,
-   {o,o}
-  /(__(\
-    " "
-
-FOX / default
+FOX
  /\   /\
 (  o.o  )
  >  ^  <
  /\___/\~~
 
-FOX / mirror
-   /\   /\
-  (  o.o  )
-   >  ^  <
- ~~/\___/\
-
-BEAR / default
+BEAR
  (o)_(o)
 (  ._.  )
  /|   |\
   "   "
 
-BEAR / mirror
- (o)_(o)
-(  ._.  )
- /|   |\
-  "   "
-
-MOUSE / default
+MOUSE
  ()__()
 (='.' )
  (")_(")
 
-MOUSE / mirror
-  ()__()
-  ( '.'=)
- (")_(")
-
-FISH / default
+FISH
   ><(((('>
  <'))))><
     ~~~
 
-FISH / mirror
-  <'))))><
-   ><(((('>
-     ~~~
-
-TURTLE / default
-   ____
- _/o  o\_
-/__    _\
-  '--'--
-
-TURTLE / mirror
+TURTLE
     ____
-  _/o  o\_
-  /_    __\
-   --'--'
+ __/ oo\_
+/  \__/ \
+\__/  \_/
 
-TURTLE / shell
-   ___
- _/o _\_
-/_//__\
-  '--'--
+CRAB
+ \  _ _  /
+  (o o)
+<(  .  )>
+ ^^   ^^
 
-CRAB / default
-  _     _
- (.)---(.)
-  (  .  )
- ^^     ^^
+BUTTERFLY
+  _   _
+ / \ / \
+(  \|/  )
+ \_/ \_/
 
-CRAB / mirror
-  _     _
- (.)---(.)
-  (  .  )
- ^^     ^^
-
-BUTTERFLY / default
- _   _
-\\(o)//
- /| |\
-/_/ \_\
-
-BUTTERFLY / mirror
- _   _
-\\(o)//
- /| |\
-/_/ \_\
-
-BEE / default
+BEE
   \   /
  >(o o)<
- /==|==\
-   \_/
+  \===/
+  /===\
 
-BEE / mirror
-  \   /
- >(o o)<
- /==|==\
-   \_/
-
-SNAKE / default
+SNAKE
    __
  _/o \___
 <__    _/
    \__/
 
-SNAKE / mirror
-      __
-  ___/ o\_
-  \_    __>
-    \__/
-
-PENGUIN / default
+PENGUIN
    _~_
   (o o)
   / V \
  /(   )\
   ^^ ^^
 
-PENGUIN / mirror
-    _~_
-   (o o)
-   / V \
-  /(   )\
-   ^^ ^^
-
-DUCK / default
-   __
-<(o )___
- (    )>
-  ^^ ^^
-
-DUCK / mirror
-     __
-  ___( o)>
-  <(    )
-   ^^ ^^
-
-DUCK / floating
+DUCK
   __
-<(o )__
- (____/
-  ~~~
+<(o )___
+ (____  )>
+   ^^ ^^
 
-BAT / default
+BAT
  /\       /\
 /  \/\_/\/  \
    ( o o )
     \ ^ /
 
-BAT / mirror
-  /\       /\
- /  \/\_/\/  \
-    ( o o )
-     \ ^ /
-
-SNAIL / default
+SNAIL
    __@
  _/o \___
 (_____  _)
     '--'
 
-SNAIL / mirror
-     @__
-  ___/ o\_
- (_  _____)
-   '--'
+DINOSAUR
+        __
+ __    /o_)
+/  \__/ /
+\______/
+  /\ /\
 
-DINOSAUR / default
-    __
- __/o \__
-/       _)
-\_/\_/\_/
-  ^^  ^^
-
-DINOSAUR / mirror
-     __
-  __/ o\__
- (_       \
-  \_/\_/\_/
-   ^^  ^^
-
-KANGAROO / default
-   /\_
-  (o  )
-  /|\_
- /  __)
-/_/ U
-
-KANGAROO / mirror
-    _/\
-   (  o)
-    _/|\
-   (__  \
-     U \_\
-
-KANGAROO / joey
+KANGAROO
    /\_
   (o  )
   /|\_)
-   / /
-  (_/
+ /  __)
+/_/  U
 
-WHALE / default
+WHALE
    ____
 < o  _\___
  \_______)
     ~~~
 
-WHALE / mirror
-     ____
-  ___/_  o >
-  (_______/
-     ~~~
-
-OCTOPUS / default
-  .---.
- ( o o )
-  \ ^ /
- /| | |\
-
-OCTOPUS / mirror
-   .---.
-  ( o o )
-   \ ^ /
-  /| | |\
-
-JELLYFISH / default
+OCTOPUS
   .---.
  ( o o )
   \___/
+ /| | |\
+/_|_|_|_\
+
+JELLYFISH
+  .---.
+ (~~~~~)
+  \___/
   /| |\
-  /   \
+ / | | \
 
-JELLYFISH / mirror
-   .---.
-  ( o o )
-   \___/
-   /| |\
-   /   \
+LIZARD
+  __
+ (o )__--
+/      \_
+\_/\_/\_/
 
-LIZARD / default
-   __
- _/o )__--
-/  __  _/
-\_/  \_/
-
-LIZARD / mirror
-      __
- --__( o\_
-  \_  __  \
-   \_/  \_/
-
-UNICORN / default
-   /\  ,
-  (o )/
-  /|\_
-  / \
-
-UNICORN / mirror
-  ,  /\
-   \( o)
-    _/|\
-     / \
-
-UNICORN / proud
+UNICORN
    /\
-  <o )\
-  /|\_
-  /  \
+  /  \_
+ (o  )\
+ /|\_/
+ / \
 
-ROBOT-PET / default
+ROBOT-PET
   [o_o]
  /|___|\
   /   \
  /_| |_\
 
-ROBOT-PET / mirror
-  [o_o]
- /|___|\
+AXOLOTL
+ <\o_o/>
+<(  |  )>
   /   \
- /_| |_\
 
-AXOLOTL / default
- =<o_o>=
-< /| |\ >
-   / \
-
-AXOLOTL / mirror
- =<o_o>=
-< /| |\ >
-   / \
-
-AXOLOTL / gills
- =<o.o>=
-< (   ) >
-  /| |\
-
-MASKED-CRITTER / default
+MASKED-CRITTER
  /\_/\
 ( o-o )
  /| |\
  /___\
 
-MASKED-CRITTER / mirror
-   /\_/\
-  ( o-o )
-   /| |\
-   /___\
+HORSE
+  ,__
+ /  oo\
+/_/|__)
+  /| |\
+ /_| |_\
 
-MASKED-CRITTER / bandit
- /\_/\
-(=o-o=)
- /| |\
- /___\
-
-HORSE / default
-   ,_)
-  / oo\
- / /|__)
-   / \
-
-HORSE / mirror
-    (_,
-   /oo \
-  (__|\ \
-    / \
-
-HORSE / mane
-   ,_)
-  / oo\
- /#/|__)
-   / \
-
-SEAL / default
+SEAL
     __
-  _(o )_
- /_____/
+ __/o )_
+/______/
+  /  \
    ~~~
 
-SEAL / mirror
-    __
-  _( o)_
-  \_____\
-    ~~~
-
-SQUID / default
+SQUID
    /\
-  (oo)
+  /oo\
+ /____\
   /||\
-  /||\
+ / || \
 
-SQUID / mirror
-    /\
-   (oo)
-   /||\
-   /||\
-
-GOAT / default
+GOAT
  /\ /\
-( o.o )
-  /Y\
+ (o.o)
+  \=/
  /| |\
   / \
 
-GOAT / mirror
-   /\ /\
-  ( o.o )
-    /Y\
-   /| |\
-    / \
+COW
+  ^__^
+ (oo)\___
+ (__)\   )
+     ||--||
 
-COW / default
-  (__ )
- (oo  )
-/|  |\
- /----\
-
-COW / mirror
-   ( __)
-   (  oo)
-    /|  |\
-   /----\
-
-COW / spotted
-  (__ )
- (oo  )
-/|o |\
- /----\
-
-PIG / default
-  _._
- (o o)
+PIG
+  ^..^
+ (o  o)
   (oo)
- /| |\
+ /|  |\
+  ^^ ^^
 
-PIG / mirror
-     _._
-    (o o)
-    (oo)
-    /| |\
-
-SHEEP / default
+SHEEP
  (oooo)
 ( o.o )
 (_____)
  ^^  ^^
 
-SHEEP / mirror
-   (oooo)
-   ( o.o )
-   (_____)
-   ^^  ^^
-
-CHICKEN / default
+CHICKEN
    __
- <(o )
-  /|\
+ _/o )>
+(  _/
+ /|\
   / \
 
-CHICKEN / mirror
-     __
-    ( o)>
-     /|\
-     / \
-
-PARROT / default
+PARROT
    __
  <(o )>
-  /|\
+  /|\__
   / \
+  ||
 
-PARROT / mirror
-     __
-   <( o)>
-     /|\
-     / \
-
-KOALA / default
+KOALA
  ( )_( )
 (  o o  )
  \  O  /
-  /| |\
+  /___\
 
-KOALA / mirror
-  ( )_( )
- (  o o  )
-  \  O  /
-   /| |\
-
-SLOTH / default
-  (o.o)
- _/| |\_
-   | |
-  /   \
-
-SLOTH / mirror
-   (o.o)
-  _/| |\_
-    | |
-   /   \
+SLOTH
+  _____
+ (o.o )
+ /|___|\_
+  |   |
+ /     \

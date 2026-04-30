@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #3f3f3f ASCII cow above the headline, animal-specific grass accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #3f3f3f ASCII cow above the headline, animal-specific grass accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #d8d2c4 ASCII sheep above the headline, animal-specific puff accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #d8d2c4 ASCII sheep above the headline, animal-specific puff accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #d6a21f ASCII bee above the headline, animal-specific pollen accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #d6a21f ASCII bee above the headline, animal-specific pollen accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 

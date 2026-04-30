@@ -2,7 +2,7 @@
 
 ## Style Prompt
 
-Sparse developer-event ASCII title-card composition with a compact #b7aaa0 ASCII rabbit above the headline, animal-specific dust accents, generous negative space, and precise typographic spacing.
+Sparse ZooDex ASCII title-card composition with a compact #b7aaa0 ASCII rabbit above the headline, animal-specific dust accents, generous negative space, and precise typographic spacing.
 
 ## Colors
 
