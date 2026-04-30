@@ -1,16 +1,30 @@
 #!/usr/bin/env node
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { getAnimalProfiles } from "./animal-library.mjs";
+import { getAnimalProfile, getAnimalProfiles } from "./animal-library.mjs";
 
 const args = parseArgs(process.argv.slice(2));
 const output = args.output || "zoodex-gallery";
 const outputDir = path.resolve(output);
 const style = args.style || "zoodex-dark";
+const featuredAnimals = [
+  "frog",
+  "cat",
+  "dog",
+  "bird",
+  "rabbit",
+  "owl",
+  "fish",
+  "turtle",
+  "crab",
+  "bee",
+  "duck",
+  "penguin",
+];
 
 await mkdir(outputDir, { recursive: true });
-const profiles = getAnimalProfiles();
-await writeFile(path.join(outputDir, "index.html"), html(profiles, style), "utf8");
+const profiles = selectProfiles(args);
+await writeFile(path.join(outputDir, "index.html"), html(profiles, style, args), "utf8");
 await writeFile(path.join(outputDir, "zoodex-ascii-zoo.txt"), textZoo(profiles), "utf8");
 
 console.log(`Created ${outputDir}/index.html`);
@@ -36,12 +50,27 @@ function parseArgs(argv) {
   return parsed;
 }
 
-function html(profiles, style) {
+function selectProfiles(options) {
+  if (options.featured) {
+    return featuredAnimals.map((name) => getAnimalProfile(name));
+  }
+
+  const profiles = getAnimalProfiles();
+  if (options["include-variants"]) {
+    return profiles.flatMap((profile) => (
+      profile.variants.map((variant) => ({ ...profile, frames: variant.frames, variant: variant.name }))
+    ));
+  }
+
+  return profiles.map((profile) => getAnimalProfile(profile.name));
+}
+
+function html(profiles, style, options) {
   const isDark = ["zoodex-dark", "devday-dark"].includes(style);
-  const variantProfiles = profiles.flatMap((profile) => (
-    profile.variants.map((variant) => ({ ...profile, frames: variant.frames, variant: variant.name }))
-  ));
-  const cards = variantProfiles.map((profile) => card(profile)).join("\n");
+  const cards = profiles.map((profile) => card(profile, options)).join("\n");
+  const countLabel = options["include-variants"]
+    ? `${profiles.length} animal variants`
+    : `${profiles.length} ASCII animals`;
 
   return `<!doctype html>
 <html lang="en">
@@ -64,7 +93,7 @@ function html(profiles, style) {
 
       body {
         margin: 0;
-        padding: 44px;
+        padding: ${options.featured ? "48px" : "44px"};
         background: var(--canvas);
         color: var(--ink);
         font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -95,8 +124,8 @@ function html(profiles, style) {
 
       .grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 18px;
+        grid-template-columns: repeat(auto-fit, minmax(${options.featured ? "250px" : "280px"}, 1fr));
+        gap: ${options.featured ? "16px" : "18px"};
       }
 
       .card {
@@ -108,7 +137,7 @@ function html(profiles, style) {
 
       .scene {
         display: grid;
-        min-height: 216px;
+        min-height: ${options.featured ? "190px" : "216px"};
         place-items: center;
         overflow: hidden;
         border-radius: 6px;
@@ -118,7 +147,7 @@ function html(profiles, style) {
       .frame {
         margin: 0;
         color: var(--ink);
-        font: 650 23px/1.08 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font: 650 ${options.featured ? "21px" : "23px"}/1.08 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
         letter-spacing: 0;
         white-space: pre;
       }
@@ -168,7 +197,7 @@ function html(profiles, style) {
       }
 
       code {
-        display: block;
+        display: ${options.featured ? "none" : "block"};
         overflow-wrap: anywhere;
         color: var(--muted);
         font: 500 12px/1.45 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
@@ -178,7 +207,7 @@ function html(profiles, style) {
   <body>
     <header>
       <h1>ZooDex</h1>
-      <p class="count">${profiles.length} ASCII animals / ${variantProfiles.length} shape variants / profile-specific motion</p>
+      <p class="count">${countLabel} / profile-specific motion</p>
     </header>
     <main class="grid">
       ${cards}
@@ -188,7 +217,7 @@ function html(profiles, style) {
 `;
 }
 
-function card(profile) {
+function card(profile, options) {
   const frame = escapeHtml(trimFrame(profile.frames[0]));
 
   return `<article

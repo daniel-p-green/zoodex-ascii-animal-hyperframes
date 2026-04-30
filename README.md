@@ -2,7 +2,7 @@
 
 A Codex skill for generating animated ASCII animal title-card compositions as HyperFrames projects.
 
-![ZooDex ASCII gallery](docs/assets/zoodex-gallery.png)
+![Curated ZooDex ASCII animal gallery](docs/assets/zoodex-gallery.png)
 
 The main skill lives at `skills/ascii-animal-hyperframes/` and includes deterministic scripts for:
 
@@ -36,9 +36,29 @@ npx hyperframes preview --port 3002
 
 ## Gallery
 
+Generate a clean one-card-per-animal gallery:
+
 ```bash
 node skills/ascii-animal-hyperframes/scripts/create-ascii-gallery.mjs \
   --output zoodex-gallery \
+  --style zoodex-dark
+```
+
+Generate the curated README preview:
+
+```bash
+node skills/ascii-animal-hyperframes/scripts/create-ascii-gallery.mjs \
+  --output zoodex-gallery-preview \
+  --featured \
+  --style zoodex-dark
+```
+
+Variant galleries are opt-in:
+
+```bash
+node skills/ascii-animal-hyperframes/scripts/create-ascii-gallery.mjs \
+  --output zoodex-gallery-variants \
+  --include-variants \
   --style zoodex-dark
 ```
 
